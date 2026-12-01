@@ -1,5 +1,18 @@
 [
   {
+    "title": "AI Agent 全解析：疯狂又好用的 Agent 实测——五个能自己干完活的疯子，和它们翻车的姿势",
+    "url": "/posts/wild-agents-field-test/",
+    "summary": "五件真活扔给五个 Agent：抓竞品定价、修 CSV 导出 bug、给老项目加导出格式、读 28 页招标 PDF、做十二页 PPT。两件干完，三件翻车。拆自主性三层、五种翻车姿势、三条放大器，附四道护栏和可运行的预算/验收循环。",
+    "section": "posts",
+    "date": "2026-12-01",
+    "tags": [
+      "AI",
+      "Agent",
+      "工具教程",
+      "编程"
+    ]
+  },
+  {
     "title": "Yunnan Mushroom Hot Pot: They Take Your Chopsticks Away for a Reason",
     "url": "/cuisine/yunnan-mushroom-hot-pot/",
     "summary": "A clear chicken broth, a plate of wild mushrooms still bruising blue, and a server who confiscates your chopsticks until the timer runs out.",

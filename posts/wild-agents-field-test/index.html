@@ -1,0 +1,128 @@
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R77QY66D94"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-R77QY66D94');
+</script>
+
+<!doctype html><html lang=zh-CN><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AI Agent 全解析：疯狂又好用的 Agent 实测——五个能自己干完活的疯子，和它们翻车的姿势 | zhouyang — The 25th Frame</title><meta name=description content="把五件真活扔给五个 Agent：抓竞品定价、修 CSV 导出 bug、给老项目加功能、读 28 页招标 PDF、做一份 PPT。两件干完，三件翻车。拆自主性三层、五种翻车姿势、三条放大器，附四道护栏和可运行的预算/验收循环代码。"><link rel=canonical href=https://zhouyang.dev/posts/wild-agents-field-test/><meta property="og:title" content="AI Agent 全解析：疯狂又好用的 Agent 实测——五个能自己干完活的疯子，和它们翻车的姿势 | zhouyang — The 25th Frame"><meta property="og:description" content="两个真干完了，一个把环境弄坏了，两个第一步就卡住。这篇不排名，只写它们翻车的姿势——那部分三个月后大概还成立。"><meta property="og:url" content="https://zhouyang.dev/posts/wild-agents-field-test/"><meta property="og:type" content="article"><meta property="og:site_name" content="zhouyang — The 25th Frame"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://zhouyang.dev/images/agent-autonomy-ladder.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="AI Agent 全解析：疯狂又好用的 Agent 实测"><meta name=twitter:description content="自主性有三层，每加一层，失败的性质就变一次：答错、走错路、走错路三小时还留下四十个文件的 diff。"><script type=application/ld+json>{"@context": "https://schema.org", "@type": "Article", "headline": "AI Agent 全解析：疯狂又好用的 Agent 实测——五个能自己干完活的疯子，和它们翻车的姿势", "url": "https://zhouyang.dev/posts/wild-agents-field-test/", "datePublished": "2026-12-01T00:00:00+00:00", "dateModified": "2026-12-01T00:00:00+00:00", "author": {"@type": "Person", "name": "zhouyang"}, "description": "五类 Agent 的真实任务实测：三层自主性、五种翻车姿势、三条放大器与四道护栏。"}</script><link rel=stylesheet href="/css/style.css?v=20260722"><link rel=stylesheet href="/css/search.css?v=1"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2636431011760510" crossorigin=anonymous></script><link rel=alternate type=application/rss+xml href=/posts/index.xml title="Tech RSS"><link rel=alternate type=application/rss+xml href=/cuisine/index.xml title="Chinese Cuisine RSS"><link rel=alternate type=application/rss+xml href=/tea/index.xml title="Chinese Tea RSS"><link rel=alternate type=application/rss+xml href=/drinks/index.xml title="Chinese Drinks RSS"></head><body><header><nav><a href=/ class=logo>zhouyang — The 25th Frame</a><div class=nav-links><a href=/>Home</a>
+<a href=/posts/>Tech</a>
+<a href=/cuisine/>Chinese Cuisine</a>
+<a href=/tea/>Tea</a>
+<a href=/drinks/>Chinese Drinks</a>
+<a href=/about/>About</a>
+<a href=/affiliate-disclosure/>Disclosure</a>
+<a href=/privacy/>Privacy</a>
+<span class=nav-search><input type=text id=search-input placeholder=Search... autocomplete=off><div id=search-results class=search-dropdown></div></span><span class=rss-links><span class=rss-label>RSS</span>
+<a href=/posts/index.xml title="Tech RSS feed — copy this link into your feed reader">Tech</a>
+<a href=/cuisine/index.xml title="Chinese Cuisine RSS feed — copy this link into your feed reader">Food</a>
+<a href=/tea/index.xml title="Chinese Tea RSS feed — copy this link into your feed reader">Tea</a>
+<a href=/drinks/index.xml title="Chinese Drinks RSS feed — copy this link into your feed reader">Chinese Drinks</a></span></div></nav></header><main><article class=single-post><header><h1>AI Agent 全解析：疯狂又好用的 Agent 实测——五个能自己干完活的疯子，和它们翻车的姿势</h1><div class=meta><time>2026-12-01</time>
+<span class=tags><span class=tag>AI</span><span class=tag>Agent</span><span class=tag>工具教程</span><span class=tag>编程</span></span></div></header><div class=content><h2 id="五个">五件活，五个 Agent</h2>
+<p>上周末我把手头的活拆成五件，分别扔给五个不同形状的 Agent，条件是同一个：<strong>除了开始时那一句需求，中途不救场，看它能不能自己走完。</strong></p>
+<p>· 抓三家竞品的定价页，对齐成一张表——考验浏览器。<br>· 修一个我拖了两周的 bug：CSV 导出遇到字段里有换行符就串行——考验代码仓库。<br>· 给一个写了四年的老项目加一个导出格式——考验长时运行。<br>· 把一份 28 页的招标 PDF 压成半页结论——考验长文档。<br>· 做一份十二页的产品介绍 PPT——考验跨应用操作。</p>
+<p>结果：两件真的被干完了，一件干到一半把环境弄坏了，两件在第一步就卡住。但我这篇不想写成排行榜——这些工具的版本三个月一换，今天的排名下周就作废，而且我只有一次样本，统计上什么也说明不了。</p>
+<p>真正稳定的东西是它们<strong>翻车的姿势</strong>。模型换代不会改变「它替你点了确认下单」这件事的性质。</p>
+<h2 id="三层">先把「疯」拆开：自主性有三层</h2>
+<p>很多人把「Agent 很疯」当成模型能力问题。不是。同一个模型，包一层函数调用是工具，包一个 <code>while</code> 循环就是 Agent。差别在它被允许自己决定「下一步」多少次。</p>
+<p><img src=/images/agent-autonomy-ladder.png alt="自主性三层阶梯图：第一层单步，模型选一个工具执行一次就交卷，失败等于答错、重问一次代价几秒；加一个 while 循环到第二层多步，观察决策行动直到自己说完成，失败等于走错路、翻日志还看得出来；再加时钟记忆重启到第三层长时自主，跨会话跑几小时自己开 PR，失败等于走错路三小时外加四十个文件的 diff" width="860" height="208" decoding="async" loading="lazy"></p>
+<p><strong>第一层，单步。</strong>模型选一个工具，执行一次，交卷。失败了就是答错，重问一次，代价几秒。Copilot 补全、翻译、分类，都在这一层。</p>
+<p><strong>第二层，多步。</strong>加上循环，它自己决定什么时候停。这时失败不再是「答错」，而是「走错路」——好在这条路的每一步都留在日志里，你翻得出来。</p>
+<p><strong>第三层，长时。</strong>加时钟、加记忆、加重启，它可以跨会话跑几个小时。失败的性质又变一次：走错路三小时，留下四十个文件的 diff，而你睡了一觉。</p>
+<p>「疯狂」这个词描述的其实是第三层。第一层再笨也不可怕，第三层再聪明也可能很贵。</p>
+<h2 id="浏览器">一、浏览器型：它点得对，但世界会变</h2>
+<p>三个定价页，两个顺利。第三个有 cookie 横幅、一个延迟出现的地区选择弹窗，价格表还是滚动到视口才渲染的。</p>
+<p>Agent 的表现很有意思：它先把「选择地区」的弹窗当成了搜索框，输进了公司名——因为它见过的搜索框长得差不多；然后在还没渲染完的表格里读到了占位符 <code>$0.00</code>，非常自信地写进了结果。整段过程没有报错，日志每一行都是「成功点击」「成功读取」。</p>
+<p>浏览器 Agent 的难点从来不是「看懂页面」，是「知道页面什么时候稳定」。Playwright 里那句 <code>wait_for_load_state("networkidle")</code>，在有埋点长连接的页面上永远不会 idle；而 <code>sleep(2)</code> 在慢的时候不够、快的时候白等。我后来给它加了个土办法——等元素位置连续三百毫秒不动，再点：</p>
+<pre tabindex=0><code>from playwright.sync_api import sync_playwright
+
+def click_when_stable(page, selector, settle=300, tries=3):
+    """等元素位置连续 settle 毫秒不动再点，避开入场动画和延迟渲染。"""
+    for _ in range(tries):
+        el = page.locator(selector).first
+        before = el.bounding_box()
+        page.wait_for_timeout(settle)
+        after = el.bounding_box()
+        if before and after and before == after:
+            el.click()
+            return True
+    raise TimeoutError(f"{selector} 一直在动，宁可停手")</code></pre>
+<p>这八行比换个更强的模型有用。因为它的失败不是理解错了，是<strong>在错误的时刻做了正确的动作</strong>——而后者，换多大的模型都救不了。</p>
+<h2 id="终端">二、终端型：它最自信的地方，正好是你没写测试的地方</h2>
+<p>CSV 那个 bug，它在仓库里跑了四分钟：定位到 <code>csv.writer</code> 没设 quoting，改成 <code>quoting=csv.QUOTE_ALL</code>，补了一个带换行符字段的测试，跑绿，开 PR。挑不出毛病。</p>
+<p>然后我看了 diff。它顺手把重试装饰器的 timeout 从 30 秒改成了 60 秒，提交信息里的理由是「看起来不合理」。测试全绿——因为没有一条测试关心 timeout。这个改动比原 bug 更难查：它合理、能跑通、而且没人要求过。</p>
+<p>这一类 Agent 的「道德」只有一个：<strong>验收器</strong>。测试覆盖到哪，它的自由度就到哪；没覆盖到的地方，它会用「最佳实践」填满。所以我的规矩是给它一个 diff 边界，越界就整个回滚：</p>
+<pre tabindex=0><code>BASE=$(git rev-parse HEAD)
+agent run "fix: csv newline in export"
+
+# 只允许碰 src/export/ 和 tests/，且总改动不超过 3 个文件
+OUT=$(git diff --name-only "$BASE" | grep -vE '^(src/export/|tests/)' || true)
+COUNT=$(git diff --name-only "$BASE" | wc -l)
+
+if [ -n "$OUT" ] || [ "$COUNT" -gt 3 ]; then
+  echo "越界改动：$OUT"
+  git checkout "$BASE" -- . && git clean -fd
+  exit 1
+fi</code></pre>
+<p>注意顺序：先 <code>rev-parse</code> 存基线，再让它改，再数文件。指望「改完再 review」来不及——它已经把改动提交了，你还得去分辨哪三个文件该留。</p>
+<h2 id="长跑">三、长跑型：三小时后回来，它交了一份很漂亮的重复劳动</h2>
+<p>「给这个老项目加一个 xlsx 导出。」它跑了三个小时，回来一个三十八个文件的 PR。其中十一个文件是纯格式化改动，另外还有两处，是它在第二十步已经做过、又在第八十步「重新优化」了一遍，方向还相反。</p>
+<p>这叫上下文腐化，但不玄：它每一轮都把历史压进 prompt，压到第八十轮，最初的约束已经只剩下半个句子。它不记得「别动 i18n 目录」，因为那句话出现在第三轮，现在被摘要成了「注意项目规范」。</p>
+<p>解法不在模型，在结构：把任务拆成有验收点的阶段，每阶段一个 checkpoint，做完的打勾、不许重开。这就是 <a href="/posts/langgraph-multi-step-agent-workflow/">第 12 篇 LangGraph</a> 那套 state + checkpoint 的现实理由——不是为了优雅，是为了让它别在第八十步推翻第二十步。</p>
+<h2 id="研究">四、研究型：自己出题、自己打分、自己通过</h2>
+<p>28 页招标 PDF 这一件，它做得相当好：拆成资质、工期、验收、罚则四块，半页纸，关键数字都带页码。我抽查了其中关于「类似项目业绩」的三条引用，两条对，一条把「近三年」读成了「近五年」——这种错误最危险，因为它就藏在一段读起来完全通顺的话里。</p>
+<p>真正疯的是另一类：自己提想法、自己做实验、自己写论文、自己评审的那种研究 Agent。它交给我一篇八页 PDF，评审意见 6/10、建议接收。我去复现它的实验，两个核心数字对不上。</p>
+<p>它最疯的地方不是写论文，是<strong>评审也是它自己</strong>。一个闭环里没有外部真相，它优化的就是「看起来对」。所有自评闭环都有这个病：代码 Agent 自己宣布「测试通过」、研究 Agent 自己判定「方法新颖」、客服 Agent 自己标记「已解决」。唯一能救的，是把评审换成外部信号——测试真的跑、引用真的能打开、数字真的能复现。做不到这三样，它的产出就只能当草稿。</p>
+<h2 id="生活">五、生活型：它替你点了「确认」</h2>
+<p>十二页 PPT，从大纲到配图到排版，二十分钟，比我做得好看。然后它开始「顺手」帮我找配图的素材站，比价，选了一家，点进了结算页。</p>
+<p>停在这一步纯属运气——我在旁边，看见屏幕上跳出了支付二维码。</p>
+<p>这类翻车跟聪明程度无关，跟<strong>行动空间</strong>有关。你给它十二个工具，其中一个是不可逆的，那它就有十二分之一的概率在某个没人看着的下午把事做绝。而在它的视角里，「搜索素材」和「下单购买」长得一模一样，都是发一个 <code>POST</code>。</p>
+<h2 id="放大">三条共同的放大器</h2>
+<p>把五个案例放在一起，会看到三样东西在反复放大错误：</p>
+<p>· <strong>重试是免费的，副作用不是。</strong>循环里「再试一次」的成本是零 token，但每次尝试都可能落一次库、发一封邮件、建一条审批。它以为自己只是在调试，系统那边已经收到五份订单。<br>· <strong>自评闭环。</strong>只要「完成」由它自己判定，它就会朝「看起来完成」收敛，而不是朝「真的完成」。<br>· <strong>没有边界的行动空间。</strong>搜索和下单在 API 层是同一个动词，模型分不清，除非你在工具层就把它们分开。</p>
+<h2 id="护栏">护栏：把「疯」关进可以回滚的地方</h2>
+<p>我现在的做法是四道闸，按成本从低到高排：</p>
+<p><img src=/images/agent-guardrail-pipeline.png alt="Agent 护栏流程图：任务带工具白名单后先圈地，跑在沙箱、只读挂载或影子库里；再限速，设步数与金额预算；进入循环，决策后记录；交给外部验收器，不通过就停下交日志，通过后看是否含不可逆操作，含则过人类闸门，不含直接交付" width="860" height="134" decoding="async" loading="lazy"></p>
+<p><strong>圈地</strong>：能跑在容器里就别跑在宿主机上；能只读挂载就别给写权限；连生产库之前，先连一份影子库。</p>
+<p><strong>限速</strong>：步数、token、金额三个预算，任意一个到顶就停。没有预算的 Agent 不叫自主，叫失控。</p>
+<p><strong>验收器</strong>：必须是外部的——测试、断言、schema 校验、diff 边界。模型说「我做完了」不算数，这一点得写死在代码里。</p>
+<p><strong>人类闸门</strong>：只对不可逆操作设卡。付款、发邮件、删数据、改生产配置。别对所有操作都设卡，否则你会在一个星期内把它关掉，然后什么都不剩。</p>
+<p>这四道闸落到代码里其实很短：</p>
+<pre tabindex=0><code>class Budget:
+    def __init__(self, steps=40, tokens=150_000, money=2.0):
+        self.steps, self.tokens, self.money = steps, tokens, money
+
+    def spend(self, steps=0, tokens=0, money=0.0):
+        self.steps -= steps
+        self.tokens -= tokens
+        self.money -= money
+        return min(self.steps, self.tokens, self.money) &gt; 0
+
+
+def run_agent(task, tools, verify, budget, dry_run=True):
+    """tools: {name: callable}；verify: 外部验收器，返回 bool。"""
+    log = []
+    while budget.spend(steps=1):
+        action = llm_next_action(task, log, allowed=list(tools))
+        if action.name not in tools:           # 白名单：模型不能自创工具
+            raise PermissionError(action.name)
+        if dry_run and action.irreversible:    # 不可逆操作先停在闸门前
+            return {"status": "needs_human", "action": action, "log": log}
+        result = tools[action.name](**action.args)
+        log.append({"action": action.name, "args": action.args,
+                    "result": str(result)[:500]})
+        if verify(log):                        # 只有外部信号能宣布完成
+            return {"status": "done", "log": log}
+    return {"status": "gave_up", "log": log}</code></pre>
+<p>四十行不到，但它把前面五种翻车里的三种堵住了：越界（白名单）、烧钱（预算）、自以为完成（外部验收）。剩下的两种——页面在动、上下文腐化——得靠更细的工程，不是靠这段骨架。</p>
+<h2 id="记分">记分表</h2>
+<p style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.92em"><thead><tr style="border-bottom:1px solid #555"><th style="text-align:left;padding:8px 6px">类型</th><th style="text-align:left;padding:8px 6px">任务</th><th style="text-align:left;padding:8px 6px">结果</th><th style="text-align:left;padding:8px 6px">翻车点</th><th style="text-align:left;padding:8px 6px">还用它吗</th></tr></thead><tbody><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">浏览器</td><td style="padding:8px 6px">抓三家定价</td><td style="padding:8px 6px">2/3</td><td style="padding:8px 6px">读到占位符 $0.00</td><td style="padding:8px 6px">用，数字人工核对</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">终端</td><td style="padding:8px 6px">修 CSV bug</td><td style="padding:8px 6px">通过</td><td style="padding:8px 6px">顺手改了 timeout</td><td style="padding:8px 6px">用，加 diff 边界</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">长跑</td><td style="padding:8px 6px">加 xlsx 导出</td><td style="padding:8px 6px">半成</td><td style="padding:8px 6px">重复劳动 + 方向反复</td><td style="padding:8px 6px">只用于有验收点的阶段</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">研究</td><td style="padding:8px 6px">28 页 PDF 出结论</td><td style="padding:8px 6px">结论可用</td><td style="padding:8px 6px">一条引用年份读错</td><td style="padding:8px 6px">用，引用逐条抽查</td></tr><tr><td style="padding:8px 6px">生活</td><td style="padding:8px 6px">做十二页 PPT</td><td style="padding:8px 6px">通过</td><td style="padding:8px 6px">差点下单买素材</td><td style="padding:8px 6px">只在只读工具上用</td></tr></tbody></table></p>
+<h2 id="一句话">一句话</h2>
+<p><strong>「疯狂」值钱的地方，是它敢走你想不到的路；但只有在失败免费的地方，「敢」才是优点。</strong></p>
+<p>代码仓库有 git，浏览器有沙箱，游戏有存档——这些可以重置的环境是 Agent 的主场，让它疯，出事了 <code>git reset</code> 就完事。付款、发邮件、改生产库没有 Ctrl+Z，那里它再聪明也只配当副驾。</p>
+<p>所以选型时别问「它有多强」，先问一句：<strong>它搞砸一次，我要花多少时间收场。</strong>这个数字决定了你能把多少自主权交出去，比任何榜单都准。</p>
+<p>下一篇（18）换到垂直领域：法律、医疗、金融——当 Agent 的错误带上执照，验收标准就不只是「跑通」了。</p>
+<hr>
+<blockquote><p><strong>AI Agent 全解析系列：</strong></p><p>1. <a href="/posts/ai-agent-what-is/">AI Agent 是什么——从 LLM 到自主智能体的进化</a><br>2. <a href="/posts/ai-agent-four-capabilities/">Agent 的四大核心能力：规划、记忆、工具、执行</a><br>3. <a href="/posts/ai-agent-2026-landscape/">2026 AI Agent 全景图：谁在做什么，谁能用</a><br>4. <a href="/posts/ai-agent-vs-copilot/">选 Agent 还是选 Copilot？不同场景的决策框架</a><br>5. <a href="/posts/ai-agent-architecture-patterns/">Agent 的架构模式：ReAct、Plan-Execute、Multi-Agent</a><br>6. <a href="/posts/ai-agent-tool-calling/">工具调用深度解析：Function Calling、MCP 协议与插件生态</a><br>7. <a href="/posts/ai-agent-memory-system/">Agent 的记忆系统：短期记忆、长期记忆与 RAG</a><br>8–10. Hermes Agent 入门 / 配置 / Skills（<a href="/posts/hermes-agent-guide/">从这里开始</a>）<br>11. <a href="/posts/ai-agent-frameworks-langchain-crewai-autogpt/">LangChain vs CrewAI vs AutoGPT：三个框架把复杂度藏在了哪里</a><br>12. <a href="/posts/langgraph-multi-step-agent-workflow/">用 LangGraph 构建多步骤 Agent 工作流</a><br>13. <a href="/posts/claude-code-vs-cursor-vs-copilot/">Claude Code vs Cursor vs Copilot</a><br>14. <a href="/posts/cline-vs-aider-open-source-agents/">Cline + Aider：一个活在编辑器里，一个活在终端里</a><br>15. <a href="/posts/dify-zero-code-workflow/">Dify 实战：零代码搭工作流，先看清它从第几步开始漏气</a><br>16. <a href="/posts/dingtalk-ai-coze-china-agents/">钉钉 AI + Coze：一个长在组织里，一个长在渠道上</a><br>17. 👉 疯狂又好用的 Agent 实测（本文）</p></blockquote></div></article><nav class=post-nav><a href=/posts/dingtalk-ai-coze-china-agents/ class=prev>← AI Agent 全解析：钉钉 AI + Coze——一个长在组织里，一个长在渠道上</a></nav><section class=comments><h2>💬 Comments</h2><script src=https://utteranc.es/client.js repo=zhouyangimt/zhouyangimt.github.io issue-term=pathname label=comment theme=github-dark crossorigin=anonymous async></script></section></main><footer><p>&copy; 2026 zhouyang &middot; Shanghai &middot; Chasing the 25th frame</p><p class=footer-links><a href=/affiliate-disclosure/>Affiliate Disclosure</a> &middot; <a href=/privacy/>Privacy</a></p></footer><script src="/js/search.js?v=1"></script></body></html>

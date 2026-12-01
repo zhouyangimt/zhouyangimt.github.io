@@ -43,7 +43,7 @@
 - [x] 06: 实战工作流 (2026-06-22)
 
 ## 系列：AI Agent 全解析
-**进度**: 15/23 篇
+**进度**: 16/23 篇
 
 - [x] 01: AI Agent 是什么——从 LLM 到自主智能体的进化 (2026-09-08)
 - [x] 02: Agent 的四大核心能力：规划、记忆、工具、执行 (2026-09-15)
@@ -65,7 +65,8 @@
   posts/dify-zero-code-workflow
 - [x] 16: 钉钉 AI + Coze：一个长在组织里，一个长在渠道上 (2026-11-24)
   posts/dingtalk-ai-coze-china-agents
-- [ ] 17: 疯狂又好用的 Agent 实测
+- [x] 17: 疯狂又好用的 Agent 实测（2026-12-01）
+  posts/wild-agents-field-test
 - [ ] 18: 垂直领域 Agent：法律、医疗、金融
 - [ ] 19: 中国 Agent 生态大乱斗
 - [ ] 20: 开源 Agent 奇行种

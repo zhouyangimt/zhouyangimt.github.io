@@ -25,11 +25,11 @@
 - 每篇有 zhouyang 个人叙事段落
 - 送礼指南推到 Phase 3
 
-## 当前进度（2026-11-27 更新）
+## 当前进度（2026-12-02 更新）
 
-- **已发布 45 篇**（Phase 1：7 篇 / Phase 2：38 篇）
+- **已发布 46 篇**（Phase 1：7 篇 / Phase 2：39 篇）
 - 全部 45 篇的封面与独立缩略图**均为真实照片，零占位图**（2026-09-16 补齐 8 篇封面 + 9 篇缩略图；10-28 茶刀封面取自搜狐茶刀专题实拍，vision 核验无文字无水印）
-- **下一篇：茶文化 #7《Three Teas, Six Rites》** — 三茶六礼：茶在婚俗里不是饮料，是合同的一部分。写「三茶」（下茶／定茶／合茶）与「六礼」的对应、茶为何不能移植（「茶不移本，植必子生」）被拿来类比一女不事二夫、现代婚礼里敬茶改口还剩什么、以及外国人被拉去当伴郎时该怎么接那杯茶。硬料方向：明代郎瑛《七修类稿》「种茶下子，不可移植，移植则不复生也」原文、清代「三茶六礼」的方志记载、今天闽南/潮汕敬茶流程。（茶文化 7/10–15）
+- **下一篇：茶 101 #5《Bitter, Astringent, Burnt: The Four Dials That Fix a Bad Cup》** — 同一泡茶为什么这杯好喝那杯像湿报纸：四个旋钮（水温／投茶比／时间／水质），把「苦涩」拆成单宁与咖啡因的萃取次序，写老白茶、球型乌龙、碎茶三种形态各自会怎么坏、以及「苦能化甘」这句话到底在什么条件下成立。硬料方向：《茶经·五之煮》三沸原文、儿茶素／咖啡因溶出温度差（约 80°C 对 90°C+）、GB/T 茶叶感官审评方法里浓淡与苦涩的分项描述。（茶 101 5/5–8）
 - ⚠️ **单品茶支柱就此收尾**（22 篇，早已超过 20+ 目标）。第 26 篇寿眉是白茶的收口之作（银针 → 白牡丹 → 寿眉，三篇成组）。**之后不再从单品里取题**，只写茶 101 / 茶具 / 集合文 / 茶文化这四个空支柱。
 
 ### 已发布清单（45 篇）
@@ -37,7 +37,7 @@
 | 区块 | 篇数 | slug |
 |---|---|---|
 | Guides & Teaware | 17 | five-cups-to-start-with · six-teas-one-shelf · six-types-chinese-tea-guide · gaiwan-three-fingers-one-lid · tea-storage-guide · water-for-tea · how-to-read-chinese-tea-label · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet · the-tea-year |
-| Tea Culture | 6 | tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
+| Tea Culture | 7 | three-teas-six-rites · tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
 | Green Teas | 8 | longjing · biluochun · huangshan-maofeng · xinyang-maojian · zhuyeqing · anji-baicha · taiping-houkui · luan-guapian |
 | Oolong Teas | 5 | tieguanyin · dahongpao · shuixian · rougui · fenghuang-dancong |
 | Black Teas | 4 | lapsang-souchong · jin-jun-mei · keemun · dianhong |
@@ -52,7 +52,7 @@
 | 茶种类 · 单品 | 20+ | 22 | **已达标（已收尾，不再取题）** |
 | 茶种类 · 集合文 | 5–8 | 3（six-teas-one-shelf · the-tea-year · five-cups-to-start-with） | 2–5 |
 | 茶具（佣金主力） | 8–10 | 10（gaiwan · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet） | **已满，收口** |
-| 茶文化 | 10–15 | 6 | 4–9 |
+| 茶文化 | 10–15 | 7 | 3–8 |
 | 送礼指南（Phase 3，等 DA 权重） | 3–5 | 0 | 3–5 |
 
 **剩余合计约 27–42 篇**（中位 ~35）。按周三 + 周五每周 2 篇，约 14–21 周（3.5–5 个月）。扣除 Phase 3 送礼指南 3–5 篇（需等域名权重上来），可立即排期的约 **24–37 篇**。
@@ -61,6 +61,7 @@
 
 
 ### 已完成的历史待办（无需再处理）
+- 2026-12-02：茶文化 #7《Three Teas, Six Rites》发布（`tea/three-teas-six-rites/`，正文约 1,170 词）。写三茶六礼：六礼出自《仪礼·士昏礼》（纳采以雁／问名／纳吉／纳征／请期／亲迎），茶是后世才进来的——引明·郎瑛《七修类稿》「种茶下子，不可移植，移植则不复生也。故女子受聘，谓之吃茶。又聘以茶为礼者，见其从一之义」全句，并指出这句植物学上是错的（茶当然可移栽），隐喻因此才成立；《红楼梦》二十五回王熙凤「你既吃了我们家的茶，怎么还不给我们家作媳妇」证明「吃茶＝受聘」已是日常语；硬数字：2024 年全国结婚登记 610 万对（较上年降约两成）。实操五条给被拉去当伴郎的外国人（双手全喝／先女方后男方／改口四秒别说话／别举手机／囍杯带回家不洗）。封面/缩略图为红色囍字瓷茶壶＋三杯＋杯中红枣桂圆实拍（1923×1280，pic.rmb.bdstatic.com，vision 全分辨率核验：无 watermark/logo/文字 overlay/人脸，囍 为瓷器纹样本身），缩略图同源居中 2:1 裁切。Amazon 1 条（白瓷盖碗 B07FTJTBB1）。
 - 2026-11-27：集合文 #3《Five Cups to Start With》发布（`tea/five-cups-to-start-with/`，正文约 1,300 词）。按「每克学到什么」排序的五款入门茶：龙井（教新鲜度）、铁观音（教香与味是两件乐器）、祁红（教宽容度）、白牡丹（教注意力）、熟普（教范围）；引蔡襄《茶录》1051「善别茶者，正如相工之视人气色也，隐然察之于内」；硬数字：5g/110ml、五斤鲜叶出一斤干茶、熟普渥堆 45–60 天、100g vs 357g 饼；第三方声音为天山路茶叶市场摊主「先喝，喝完再说买不买」。封面/缩略图取自搜狐茶友「四杯浅黄茶汤在白瓷杯+竹茶席」实拍（3068×2045，左对齐 3:2 裁掉右下角搜狐号水印，vision 全分辨率核验无水印无文字），缩略图同源 2:1 裁切。Amazon 2 条：六类茶样套装 B0FJQZNNZP、白瓷盖碗 B07FTJTBB1。
 - 2026-11-25：茶文化 #6《The First Pour Goes Down the Drain》发布（`tea/first-pour-rinse/`，正文约 1,200 词）。写洗茶／醒茶：三个词（洗茶 / 润茶 / 醒茶）指的是同一个动作、三种理论；物理上是湿润＋升温（冷盖碗会吃掉约 10°C，紧结的球／357g 饼／焙火条索内部第一泡还是干的）；引陆羽《茶经·六之饮》「九难」原文证明「洗」不在其列、引赵佶《大观茶论》「茶有真香，非龙麝可拟」论证第一泡才是香气所在；实操五条（沸水／三秒／洗茶水去温杯／紧压茶两道／坏茶洗不成好茶），反向清单（龙井、碧螺春、银针、黄茶不倒第一泡）。封面为盖碗＋紫砂壶＋公道杯实拍（1707×1280，搜狐 itc.cn 2025-08，vision 全分辨率核验：无文字无水印无正脸无 AI 痕迹），缩略图同源 2:1 顶部略偏下取景。Amazon 仅 1 条（玻璃公道杯 B08RYQW4FX）。
 - 2026-11-20：茶文化 #5《The Pot You Never Wash》发布（`tea/yixing-pot-never-wash/`，正文约 1,445 词）。写养壶：紫砂是未玻化的多孔陶（气孔率约 2% vs 瓷器 <1%）、包浆是茶多酚／多糖／矿物 + 手油 + 布擦的吸附层而非涂层、「一壶不事二茶」查不到明清出处（引许次纾《茶疏》1597「一壶之茶，只堪再巡」对照）、实操五条（只用热水／倒扣晾干／避免惊裂／选一种茶／开壶别煮豆腐）。原始文献两条：文震亨《长物志》「既不夺香，又无熟汤气」、周高起《阳羡茗壶系》「壶经用久，涤拭日加，自发暗然之光」。硬数据：烧成 1150–1200°C、2006 年宜兴紫砂陶制作技艺入首批国家级非遗。封面为紫砂壶＋竹茶盘实拍（1921×1280，vision 全分辨率核验：无文字无水印无人物无 AI 痕迹），缩略图同源 2:1 右下取景。Amazon 仅 1 条（水仙乌龙 B0F2G4CZV2）。

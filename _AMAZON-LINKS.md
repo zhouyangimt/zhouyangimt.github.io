@@ -1,6 +1,6 @@
 # Amazon Associates Link Ledger
 
-> Last updated: 2026-12-02
+> Last updated: 2026-12-04
 > Total unique ASINs: 88
 > Store ID: zhouyang01-20
 
@@ -36,7 +36,7 @@
 | 28 | `B0CQL2T1ZL` | Wok Spatula 17in | c/wok-guide | 2026-07-22 | `zhouyang01-20` |
 | 29 | `B07KVH87K7` | Wok Spatula 14.7in | c/wok-guide | 2026-07-22 | `zhouyang01-20` |
 | 30 | `B098R79V6M` | Wok Burner Ring | c/wok-guide | 2026-07-22 | `zhouyang01-20` |
-| 31 | `B005YR0F40` | Variable Temp Kettle | t/anji-baicha-albino-green, t/biluochun-green-snail-spring, t/gaiwan-three-fingers-one-lid, t/keemun-english-breakfast, t/lapsang-souchong-accidental-black-tea, t/luan-guapian-bare-leaf, t/ripe-puer-old-libraries-rain-wet-earth, t/six-types-chinese-tea-guide, t/taiping-houkui-monkey-chief, t/tea-horse-road, t/the-kettle, t/tieguanyin-iron-goddess-orchid, t/water-for-tea, t/zhuyeqing-bamboo-leaf-mountain | 2026-07-15 | `zhouyang01-20` |
+| 31 | `B005YR0F40` | Variable Temp Kettle | t/anji-baicha-albino-green, t/biluochun-green-snail-spring, t/four-dials-of-brewing, t/gaiwan-three-fingers-one-lid, t/keemun-english-breakfast, t/lapsang-souchong-accidental-black-tea, t/luan-guapian-bare-leaf, t/ripe-puer-old-libraries-rain-wet-earth, t/six-types-chinese-tea-guide, t/taiping-houkui-monkey-chief, t/tea-horse-road, t/the-kettle, t/tieguanyin-iron-goddess-orchid, t/water-for-tea, t/zhuyeqing-bamboo-leaf-mountain | 2026-07-15 | `zhouyang01-20` |
 | 32 | `B08592S282` | BiLuoChun Tea | t/biluochun-green-snail-spring | 2026-07-28 | `zhouyang01-20` |
 | 33 | `B0CNS8DMGM` | Yixing Clay Teapot ⚠️ 404 — listing dead since 2026-08-17, link still live in article, needs replacement or removal | t/dahongpao-wuyi-rock-tea | 2026-07-30 | `zhouyang01-20` |
 | 34 | `B0CKY7KSCV` | Variable Temp Kettle (Elite Gourmet) | t/huangshan-maofeng-misty-mountain | 2026-07-28 | `zhouyang01-20` |
@@ -118,7 +118,7 @@ Amazon requires 3 qualifying sales within 180 days of first referral.
 |-----------|------|-----------|
 | First ASINs registered | 2026-07-15 | Day 0 |
 | 180-day deadline | **2027-01-11** | — |
-| Today (2026-12-02) | Day 140 | 40 days remaining |
+| Today (2026-12-04) | Day 142 | 38 days remaining |
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Amazon Associates Link Ledger
 
-> Last updated: 2026-12-04
+> Last updated: 2026-12-07
 > Total unique ASINs: 88
 > Store ID: zhouyang01-20
 
@@ -118,7 +118,7 @@ Amazon requires 3 qualifying sales within 180 days of first referral.
 |-----------|------|-----------|
 | First ASINs registered | 2026-07-15 | Day 0 |
 | 180-day deadline | **2027-01-11** | — |
-| Today (2026-12-04) | Day 142 | 38 days remaining |
+| Today (2026-12-07) | Day 145 | 35 days remaining |
 
 ## Notes
 

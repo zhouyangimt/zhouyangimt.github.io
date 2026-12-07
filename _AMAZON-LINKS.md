@@ -12,16 +12,16 @@
 | 4 | `B09C674KFV` | Dried Shrimp | c/chinese-dried-goods-101 | 2026-07-22 | `zhouyang01-20` |
 | 5 | `B08BNP9GT5` | Dried Japanese Scallops | c/chinese-dried-goods-101 | 2026-07-22 | `zhouyang01-20` |
 | 6 | `B003U2AAQY` | Lee Kum Kee Soy Sauce | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
-| 7 | `B07PGWZCT6` | Lee Kum Kee Oyster Sauce | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
-| 8 | `B0DYBFJRQW` | Shaoxing Wine | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
-| 9 | `B07K6VD6DL` | Sesame Oil | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
+| 7 | `B07PGWZCT6` | Pearl River Bridge light soy sauce | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
+| 8 | `B0DYBFJRQW` | Lee Kum Kee premium oyster sauce | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
+| 9 | `B07K6VD6DL` | Soeos Shaoxing cooking wine | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
 | 10 | `B0CSZ2KKTZ` | Chinkiang Vinegar (Gold Plum) | c/chinese-pantry-staples, c/chinese-vinegars-101 | 2026-07-22 | `zhouyang01-20` |
 | 11 | `B01M31VHNZ` | Doubanjiang | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
 | 12 | `B071CX48ZS` | Sichuan Peppercorns | c/chinese-pantry-staples, c/chinese-spices-101 | 2026-07-22 | `zhouyang01-20` |
 | 13 | `B0DYFCXNJ1` | Star Anise | c/chinese-pantry-staples, c/chinese-spices-101 | 2026-07-22 | `zhouyang01-20` |
 | 14 | `B087PQCR16` | Five Spice Powder | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
-| 15 | `B08NTW3SVM` | White Pepper | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
-| 16 | `B074H6M5XH` | MSG | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
+| 15 | `B08NTW3SVM` | Roots Circle organic cornstarch | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
+| 16 | `B074H6M5XH` | 365 by Whole Foods toasted sesame oil | c/chinese-pantry-staples | 2026-07-22 | `zhouyang01-20` |
 | 17 | `B0CP8LGSZ3` | Cardamom | c/chinese-spices-101 | 2026-07-22 | `zhouyang01-20` |
 | 18 | `B0GSD7TPTD` | Angelica Dahurica | c/chinese-spices-101 | 2026-07-22 | `zhouyang01-20` |
 | 19 | `B0CP8YL4MJ` | Fennel Seeds | c/chinese-spices-101 | 2026-07-22 | `zhouyang01-20` |

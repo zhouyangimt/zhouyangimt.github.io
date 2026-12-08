@@ -1,0 +1,127 @@
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R77QY66D94"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-R77QY66D94');
+</script>
+
+<!doctype html><html lang=zh-CN><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AI Agent 全解析：垂直领域 Agent——法律、医疗、金融，当错误开始带上执照 | zhouyang — The 25th Frame</title><meta name=description content="通用 Agent 答错，你损失时间；垂直 Agent 答错，要有人签字。拆法律、医疗、金融三类场景的验收差异：引用必须回到原文、红旗规则前置、全链路审计，附三段可运行的校验与留痕代码。"><link rel=canonical href=https://zhouyang.dev/posts/vertical-agents-law-medicine-finance/><meta property="og:title" content="AI Agent 全解析：垂直领域 Agent——法律、医疗、金融，当错误开始带上执照 | zhouyang — The 25th Frame"><meta property="og:description" content="同一个模型放进律所、医院、券商，错误就从「不好用」变成「谁负责」。三个行业各自卡在哪一层，以及那一层为什么不能交给模型。"><meta property="og:url" content="https://zhouyang.dev/posts/vertical-agents-law-medicine-finance/"><meta property="og:type" content="article"><meta property="og:site_name" content="zhouyang — The 25th Frame"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://zhouyang.dev/images/vertical-agent-pipeline.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="AI Agent 全解析：垂直领域 Agent——法律、医疗、金融，当错误开始带上执照 | zhouyang — The 25th Frame"><meta name=twitter:description content="法律要引用回原文，医疗要规则在前，金融要每句话可追溯——垂直 Agent 拼的不是模型，是模型外面那一圈。"><script type=application/ld+json>{"@context": "https://schema.org", "@type": "Article", "headline": "AI Agent 全解析：垂直领域 Agent——法律、医疗、金融，当错误开始带上执照", "url": "https://zhouyang.dev/posts/vertical-agents-law-medicine-finance/", "datePublished": "2026-12-08T00:00:00+00:00", "dateModified": "2026-12-08T00:00:00+00:00", "author": {"@type": "Person", "name": "zhouyang"}, "description": "法律、医疗、金融三类垂直 Agent 的验收差异与工程结构：引用回原文、红旗规则前置、全链路审计。"}</script><link rel=stylesheet href="/css/style.css?v=20260722"><link rel=stylesheet href="/css/search.css?v=1"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2636431011760510" crossorigin=anonymous></script><link rel=alternate type=application/rss+xml href=/posts/index.xml title="Tech RSS"><link rel=alternate type=application/rss+xml href=/cuisine/index.xml title="Chinese Cuisine RSS"><link rel=alternate type=application/rss+xml href=/tea/index.xml title="Chinese Tea RSS"><link rel=alternate type=application/rss+xml href=/drinks/index.xml title="Chinese Drinks RSS"></head><body><header><nav><a href=/ class=logo>zhouyang — The 25th Frame</a><div class=nav-links><a href=/>Home</a>
+<a href=/posts/>Tech</a>
+<a href=/cuisine/>Chinese Cuisine</a>
+<a href=/tea/>Tea</a>
+<a href=/drinks/>Chinese Drinks</a>
+<a href=/about/>About</a>
+<a href=/affiliate-disclosure/>Disclosure</a>
+<a href=/privacy/>Privacy</a>
+<span class=nav-search><input type=text id=search-input placeholder=Search... autocomplete=off><div id=search-results class=search-dropdown></div></span><span class=rss-links><span class=rss-label>RSS</span>
+<a href=/posts/index.xml title="Tech RSS feed — copy this link into your feed reader">Tech</a>
+<a href=/cuisine/index.xml title="Chinese Cuisine RSS feed — copy this link into your feed reader">Food</a>
+<a href=/tea/index.xml title="Chinese Tea RSS feed — copy this link into your feed reader">Tea</a>
+<a href=/drinks/index.xml title="Chinese Drinks RSS feed — copy this link into your feed reader">Chinese Drinks</a></span></div></nav></header><main><article class=single-post><header><h1>AI Agent 全解析：垂直领域 Agent——法律、医疗、金融，当错误开始带上执照</h1><div class=meta><time>2026-12-08</time>
+<span class=tags><span class=tag>AI</span><span class=tag>Agent</span><span class=tag>工具教程</span><span class=tag>编程</span></span></div></header><div class=content><h2 id="opening">一份二十页的合同，和一句说不清的「不构成风险」</h2>
+<p>朋友在一家法律科技公司做产品，上周拉我看他们合同审查 Agent 的内测。二十页的采购合同，它把付款节点、违约金比例、争议管辖都标了出来，用时四分钟，差不多是实习生的二十倍。</p>
+<p>朋友挺高兴，直到法务总监指着屏幕问了一句：第 8.3 条的自动续约，为什么没标？</p>
+<p>Agent 的回答是「该条款不构成重大风险」。它说得通——金额没超阈值，表述也常规。但那条自动续约每次悄悄延三年，按合同总价算是七位数。</p>
+<p>演示到此结束。</p>
+<p>这跟我之前写过的 Agent 翻车不是一回事。浏览器 Agent 抓错价格，你损失一张表；代码 Agent 改错文件，<code>git reset</code> 还能回来。垂直领域的 Agent 出错，损失的是一个<strong>签字</strong>。法律、医疗、金融的共同点不是知识密度高，是它们的输出会被当成专业意见使用，而专业意见背后有执照、有责任主体、有监管。</p>
+<h2 id="three-costs">三个行业，三种「贵」</h2>
+<p>把这三类场景放在一起，最先要看的不是模型能力，是错误的价格。</p>
+<p style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.92em"><thead><tr style="border-bottom:1px solid #555"><th style="text-align:left;padding:8px 6px">行业</th><th style="text-align:left;padding:8px 6px">答错的代价</th><th style="text-align:left;padding:8px 6px">谁承担</th><th style="text-align:left;padding:8px 6px">验收的重心</th></tr></thead><tbody><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">法律</td><td style="padding:8px 6px">漏条款、编判例</td><td style="padding:8px 6px">当事人，和签字的律师</td><td style="padding:8px 6px">每条结论能回到原文</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">医疗</td><td style="padding:8px 6px">漏红旗、分诊错级</td><td style="padding:8px 6px">患者的身体和时间窗</td><td style="padding:8px 6px">该转诊的必须转</td></tr><tr><td style="padding:8px 6px">金融</td><td style="padding:8px 6px">错数字、越界建议</td><td style="padding:8px 6px">客户资金和机构牌照</td><td style="padding:8px 6px">说过的每句话可追溯</td></tr></tbody></table></p>
+<p>这三种代价，决定了三套完全不同的验收。通用 Agent 的指标是「任务完成率」，垂直 Agent 的指标得是「错误成本 × 错误率」，而且错误必须分类型——漏报和误报从来不是一个价钱。</p>
+<h2 id="law">法律：引用必须能回到原文</h2>
+<p>合同审查和判例检索，看起来是两种任务，底层要求是同一条：<strong>每条结论都要能定位到出处</strong>。不是「根据相关法律规定」，而是第几条第几款，原文怎么写的。</p>
+<p>2023 年纽约那起案子很多做法律科技的人都记得：一位律师用 ChatGPT 写动议，引了六个判例，六个都不存在，法官罚了他五千美元。事后看，模型编得很像——案名、法院、年份、引注格式一个不缺。问题不在它编，在这份文书从生成到递交，没有任何一步去核对「这个案子真的存在吗」。</p>
+<p>这就是垂直 Agent 的第一道闸：验证器放在模型外面，而且只认原文。</p>
+<pre tabindex=0><code>import re
+from difflib import SequenceMatcher
+
+def norm(s):
+    return re.sub(r"\s+", "", s)
+
+def verify(findings, clauses, threshold=0.92):
+    """每条结论必须落回某个条款的原文；落不回去就拒答。"""
+    kept, rejected = [], []
+    for f in findings:
+        src = clauses.get(f["clause_id"])
+        if not src:
+            rejected.append((f, "条款编号不存在"))
+            continue
+        quote, body = norm(f["quote"]), norm(src)
+        if quote in body:
+            kept.append(f)
+            continue
+        # 允许空格/OCR 差异，但不允许「意思相近」
+        if len(quote) > 12 and SequenceMatcher(None, quote, body).ratio() >= threshold:
+            kept.append(f)
+        else:
+            rejected.append((f, "引用对不上原文"))
+    return kept, rejected</code></pre>
+<p>这段代码不提升任何理解能力。它的作用是把「看起来对」变成「可核对」，拦掉的恰恰是最危险的那类错误：句子通顺、逻辑成立、原文里没有。</p>
+<p>配套的还有一条产品规则：<strong>找不到依据就拒答</strong>。允许模型说「这份合同里没有约定」，不允许它用「行业惯例」补一个。拒答率上升会难看，但比漏掉一条自动续约便宜得多。</p>
+<h2 id="medical">医疗：规则在前，模型在后</h2>
+<p>互联网医院的分诊，是我见过对架构顺序最敏感的场景。胸痛、静息呼吸困难、意识改变——这些红旗症状必须在进入模型之前就被拦住，命中任意一条，直接转急诊，连一次推理都不做。</p>
+<p>原因很简单：模型的失败是概率的，红旗的失败是不可接受的。把不可接受的东西放在概率环节后面，等于拿概率赌。</p>
+<p><img src=/images/vertical-agent-triage.png alt="医疗分诊流程图：患者主诉先进入红旗规则匹配，命中胸痛、呼吸困难、意识改变任意一条就立即转急诊且不经过模型；未命中才由模型生成分诊建议，再做完整性与置信度检查，信息不足或低置信转人工护士，通过则输出分诊建议、就医指引和免责声明，全程留痕" width="501" height="1068" decoding="async" loading="lazy"></p>
+<p>落地时有个容易踩的坑：<strong>别对自由文本做裸关键词匹配</strong>。「没有胸痛」会被「胸痛」命中，一句否认把患者送进急诊。所以入口要做成结构化问诊表单，红旗判断只看明确的布尔字段。</p>
+<pre tabindex=0><code>RED_FLAGS = {
+    "chest_pain": "胸痛持续超过 15 分钟，或伴出汗、放射痛",
+    "dyspnea": "静息呼吸困难或口唇发紫",
+    "consciousness": "意识模糊、晕厥、无法唤醒",
+}
+
+def triage(form: dict) -> dict:
+    # form 来自结构化问诊，不是一段自由文本
+    hits = [k for k in RED_FLAGS if form.get(k) is True]
+    if hits:
+        return {"route": "emergency",
+                "reason": [RED_FLAGS[k] for k in hits],
+                "llm_used": False}
+    if not form.get("duration") or not form.get("age"):
+        return {"route": "human", "reason": ["信息不足"], "llm_used": False}
+
+    draft = llm_triage(form)        # 只生成解释和就医建议
+    if draft["confidence"] &lt; 0.8:
+        return {"route": "human", "reason": ["低置信"], "llm_used": True}
+    return {"route": "self_care", "text": draft["text"], "llm_used": True}</code></pre>
+<p>注意 <code>is True</code>：只认明确勾选，不认自由文本里出现过的词。误报会挤占急诊资源，漏报会出人命，两头都贵，所以入口必须结构化。模型在这里只做两件事：把结构化信息翻译成人话，以及给出就医建议。不开药、不给剂量、不下诊断——这三件事写死在产品边界里，不写进 prompt。</p>
+<h2 id="finance">金融：合规不是页脚，是产品结构</h2>
+<p>很多金融 Agent 的「合规」就是回答末尾加一句「不构成投资建议」。这不是合规，是心理安慰。真正的监管要求至少有四样：适当性（谁能看）、留痕（说过什么）、可回溯（依据哪份材料）、禁词（不许承诺收益）。</p>
+<p>还有一条工程纪律：<strong>计算和叙述分离</strong>。收益率、回撤、集中度由代码从结构化数据算好，模型只负责解释。让模型自己算数，它会在小数点后面错得很自信，而这类错误最难被读者发现。</p>
+<pre tabindex=0><code>import hashlib, json, re, time
+BANNED = [r"保本", r"稳赚", r"承诺收益", r"零风险"]
+
+def audited_answer(question, docs, model):
+    out = model(question, docs)
+    for p in BANNED:
+        if re.search(p, out):
+            return {"status": "blocked", "reason": f"禁词: {p}"}
+    rec = {"ts": int(time.time()), "q": question,
+           "doc_ids": [d["id"] for d in docs],
+           "model": model.name, "out": out}
+    rec["hash"] = hashlib.sha256(
+        json.dumps(rec, ensure_ascii=False, sort_keys=True).encode()
+    ).hexdigest()
+    audit_log.write(rec)            # 追加写，不允许改
+    return {"status": "ok", "text": out, "audit_id": rec["hash"][:12]}</code></pre>
+<p>这段没有一行在提升回答质量。它保证的是出事后说得清：谁、在什么时候、基于哪几份材料、由哪个版本的模型说的。监管要的正是这个。审计日志的哈希链还有个副作用——它让「事后偷偷改记录」这件事变得很麻烦。</p>
+<h2 id="architecture">拆完三家，结构是同一个</h2>
+<p>把三个案例叠在一起，模型的位置其实很固定：前面是把材料变成可检索、可核对的结构，后面是把输出变成可验证的证据。模型夹在中间，只负责语言。</p>
+<p><img src=/images/vertical-agent-pipeline.png alt="垂直领域 Agent 管线图：合同、病历或交易材料先做脱敏分节与去标识，再进入锁定版本的权威源检索；模型只负责理解与起草；输出由外部校验检查引用、规则和数值，不通过就拒答或退回补证；通过后按风险分级，低风险带出处交付，高风险过人类复核闸门；全流程写审计日志" width="544" height="1364" decoding="async" loading="lazy"></p>
+<p>越垂直，模型占的比重越小。一个通用聊天产品，九成的价值在模型；一个合同审查产品，模型可能只占三成，剩下是条款库、版本管理、权限、审计。这也是「套壳 GPT」做不了垂直的原因——缺的从来不是模型，是模型外面那一圈。</p>
+<p>这块和 <a href="/posts/ai-agent-memory-system/">第 7 篇讲的记忆与 RAG</a> 是同一个道理，只是垂直场景把「检索」换成了「带版本和编号的权威源」，把「记忆」换成了「留痕」。</p>
+<h2 id="evaluation">验收：先测「该拒答的」</h2>
+<p>垂直 Agent 的测试集至少要分三类：正常样本、边界样本、该拒答的样本。第三类最容易被忽略，也最能区分玩具和产品。一个从不拒答的合同审查 Agent，等于一个从不举手说「这条我没把握」的实习生。</p>
+<p>指标也别用准确率。用风险加权错误率：给每种错误定权重，漏掉自动续约权重 50，多标一条无关条款权重 1，然后算加权和。一千份合同里漏一条，和错标五十条，在这个指标下不是一个量级。通用 Agent 比谁做得多，垂直 Agent 比谁错得少、错得看得见。</p>
+<h2 id="jobs">被吃掉的是任务，不是头衔</h2>
+<p>回到标题里那个问题。这三个行业里，被替代的不是「律师」「医生」「分析师」，是任务切片。</p>
+<p style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.92em"><thead><tr style="border-bottom:1px solid #555"><th style="text-align:left;padding:8px 6px">任务</th><th style="text-align:left;padding:8px 6px">现在的状态</th><th style="text-align:left;padding:8px 6px">三年后</th></tr></thead><tbody><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">检索、摘要、格式整理</td><td style="padding:8px 6px">基本被吃掉</td><td style="padding:8px 6px">人只抽查</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">初稿、初筛、分诊建议</td><td style="padding:8px 6px">机器起草，人改</td><td style="padding:8px 6px">人复核例外</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">签字、担责、出庭</td><td style="padding:8px 6px">人</td><td style="padding:8px 6px">还是人</td></tr><tr><td style="padding:8px 6px">谈判、告知坏消息、复杂判断</td><td style="padding:8px 6px">人</td><td style="padding:8px 6px">人，且更值钱</td></tr></tbody></table></p>
+<p>头衔是由任务堆起来的，任务被抽走一半，头衔就会缩水，但不会一夜消失。真正受冲击的是过去用来培养专家的入口岗位——整理卷宗、写会议纪要、做基础检索。这些活恰好是 AI 最擅长的，也恰好是新人练手的。这是个真问题，靠「学会用 AI」一句话糊弄不过去。</p>
+<h2 id="closing">一句话</h2>
+<p>垂直 Agent 成熟的标志，不是它答得多像专家，是它知道什么时候闭嘴、把材料退回去、把人叫来。在医院、律所、券商，最值钱的能力一直是这个。</p>
+<p>所以评估一个行业 Agent，别先看 demo 有多顺。先问：它上一次说「我不知道」是什么时候？如果从来没有，那它还没进这个行业。</p>
+<p>下一篇（19）回到中国 Agent 生态：Kimi、豆包、文心、通义，四家大厂各自在抢什么，以及为什么它们的产品长得越来越像。</p>
+<hr>
+<blockquote><p><strong>AI Agent 全解析系列：</strong></p><p>1. <a href="/posts/ai-agent-what-is/">AI Agent 是什么——从 LLM 到自主智能体的进化</a><br>2. <a href="/posts/ai-agent-four-capabilities/">Agent 的四大核心能力：规划、记忆、工具、执行</a><br>3. <a href="/posts/ai-agent-2026-landscape/">2026 AI Agent 全景图：谁在做什么，谁能用</a><br>4. <a href="/posts/ai-agent-vs-copilot/">选 Agent 还是选 Copilot？不同场景的决策框架</a><br>5. <a href="/posts/ai-agent-architecture-patterns/">Agent 的架构模式：ReAct、Plan-Execute、Multi-Agent</a><br>6. <a href="/posts/ai-agent-tool-calling/">工具调用深度解析：Function Calling、MCP 协议与插件生态</a><br>7. <a href="/posts/ai-agent-memory-system/">Agent 的记忆系统：短期记忆、长期记忆与 RAG</a><br>8–10. Hermes Agent 入门 / 配置 / Skills（<a href="/posts/hermes-agent-guide/">从这里开始</a>）<br>11. <a href="/posts/ai-agent-frameworks-langchain-crewai-autogpt/">LangChain vs CrewAI vs AutoGPT：三个框架把复杂度藏在了哪里</a><br>12. <a href="/posts/langgraph-multi-step-agent-workflow/">用 LangGraph 构建多步骤 Agent 工作流</a><br>13. <a href="/posts/claude-code-vs-cursor-vs-copilot/">Claude Code vs Cursor vs Copilot</a><br>14. <a href="/posts/cline-vs-aider-open-source-agents/">Cline + Aider：一个活在编辑器里，一个活在终端里</a><br>15. <a href="/posts/dify-zero-code-workflow/">Dify 实战：零代码搭工作流，先看清它从第几步开始漏气</a><br>16. <a href="/posts/dingtalk-ai-coze-china-agents/">钉钉 AI + Coze：一个长在组织里，一个长在渠道上</a><br>17. <a href="/posts/wild-agents-field-test/">疯狂又好用的 Agent 实测</a><br>18. 👉 垂直领域 Agent：法律、医疗、金融（本文）</p></blockquote>
+</div></article><nav class=post-nav><a href=/posts/wild-agents-field-test/ class=prev>← AI Agent 全解析：疯狂又好用的 Agent 实测——五个能自己干完活的疯子，和它们翻车的姿势</a></nav><section class=comments><h2>💬 Comments</h2><script src=https://utteranc.es/client.js repo=zhouyangimt/zhouyangimt.github.io issue-term=pathname label=comment theme=github-dark crossorigin=anonymous async></script></section></main><footer><p>&copy; 2026 zhouyang &middot; Shanghai &middot; Chasing the 25th frame</p><p class=footer-links><a href=/affiliate-disclosure/>Affiliate Disclosure</a> &middot; <a href=/privacy/>Privacy</a></p></footer><script src="/js/search.js?v=1"></script></body></html>

@@ -1,6 +1,6 @@
 # Amazon Associates Link Ledger
 
-> Last updated: 2026-12-07
+> Last updated: 2026-12-09
 > Total unique ASINs: 88
 > Store ID: zhouyang01-20
 
@@ -42,7 +42,7 @@
 | 34 | `B0CKY7KSCV` | Variable Temp Kettle (Elite Gourmet) | t/huangshan-maofeng-misty-mountain | 2026-07-28 | `zhouyang01-20` |
 | 35 | `B0CQRTGM73` | Gaiwan Set ⚠️ removed from site 2026-09, ledger row kept for history | t/dahongpao, t/shuixian | 2026-07-30 | `zhouyang01-20` |
 | 36 | `B00CEC77EM` | Da Hong Pao Oolong ⚠️ 404 — listing dead since 2026-08-17, link still live in article, needs replacement or removal | t/dahongpao-wuyi-rock-tea | 2026-07-30 | `zhouyang01-20` |
-| 37 | `B07FTJTBB1` | Gaiwan | t/five-cups-to-start-with, t/gaiwan-three-fingers-one-lid, t/jin-jun-mei-golden-eyebrow, t/ripe-puer-old-libraries-rain-wet-earth, t/three-teas-six-rites, t/tieguanyin-iron-goddess-orchid | 2026-07-15 | `zhouyang01-20` |
+| 37 | `B07FTJTBB1` | Gaiwan | t/five-cups-to-start-with, t/gaiwan-three-fingers-one-lid, t/jin-jun-mei-golden-eyebrow, t/ripe-puer-old-libraries-rain-wet-earth, t/the-slurp, t/three-teas-six-rites, t/tieguanyin-iron-goddess-orchid | 2026-07-15 | `zhouyang01-20` |
 | 38 | `B0BDZ4GKM8` | Tea Tray | t/gaiwan-three-fingers-one-lid, t/six-teas-one-shelf, t/tea-chan-one-cup, t/tea-horse-road | 2026-07-15 | `zhouyang01-20` |
 | 39 | `B08ZKTJ8NN` | Glass Teapot | t/anji-baicha-albino-green, t/huangshan-maofeng-misty-mountain, t/jin-jun-mei-golden-eyebrow, t/lid-left-open, t/luan-guapian-bare-leaf, t/taiping-houkui-monkey-chief | 2026-07-28 | `zhouyang01-20` |
 | 40 | `B08594J16T` | Huangshan Maofeng Tea | t/huangshan-maofeng-misty-mountain, t/luan-guapian-bare-leaf | 2026-07-28 | `zhouyang01-20` |
@@ -118,7 +118,7 @@ Amazon requires 3 qualifying sales within 180 days of first referral.
 |-----------|------|-----------|
 | First ASINs registered | 2026-07-15 | Day 0 |
 | 180-day deadline | **2027-01-11** | — |
-| Today (2026-12-07) | Day 145 | 35 days remaining |
+| Today (2026-12-09) | Day 147 | 33 days remaining |
 
 ## Notes
 

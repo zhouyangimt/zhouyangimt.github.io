@@ -27,9 +27,9 @@
 
 ## 当前进度（2026-12-09 更新）
 
-- **已发布 48 篇**（Phase 1：7 篇 / Phase 2：41 篇）
+- **已发布 49 篇**（Phase 1：7 篇 / Phase 2：42 篇）
 - 全部 45 篇的封面与独立缩略图**均为真实照片，零占位图**（2026-09-16 补齐 8 篇封面 + 9 篇缩略图；10-28 茶刀封面取自搜狐茶刀专题实拍，vision 核验无文字无水印）
-- **下一篇：茶文化 #8《Never Fill the Cup》** — 为什么中国主人给客人只斟七分满、为什么「满杯酒半杯茶」不是客套；空杯／半杯／满杯在茶桌上的三种含义，续水的时机，以及「端茶送客」这句老话背后那套用茶当信号的规矩（客人端杯＝有事说，主人举杯＝送客）。硬料方向：明清笔记里「茶七酒八」的出处、潮汕／闽南工夫茶「酒满敬人茶满欺人」的说法、GB/T 里的审评注水比为何与待客斟茶无关。（茶文化 8/10–15）
+- **下一篇：茶文化 #9《No Sugar, No Milk》** — 中国人喝了一千年不加糖不加奶的茶；唐宋往锅里放盐、姜、枣、橘皮、茱萸、薄荷的那段历史，以及陆羽在《茶经·六之饮》里把这种喝法骂成「沟渠间弃水」的原话（「或用葱、姜、枣、橘皮、茱萸、薄荷之等，煮之百沸……斯沟渠间弃水耳，而习俗不已」）。硬料方向：英国 1662 年凯瑟琳王后把饮茶带进宫、糖在 17 世纪欧洲是奢侈品所以茶必须加糖加奶、蒙古／西藏酥油茶与奶茶是「加东西」的例外、以及 2015 年后新式茶饮把糖又倒回中国人杯子里这场反转。第三人称声音用上海开茶铺的老板。结尾不要写成「怎么喝」，落在一个反问上。（茶文化 9/10–15）
 - ⚠️ **单品茶支柱就此收尾**（22 篇，早已超过 20+ 目标）。第 26 篇寿眉是白茶的收口之作（银针 → 白牡丹 → 寿眉，三篇成组）。**之后不再从单品里取题**，只写茶 101 / 茶具 / 集合文 / 茶文化这四个空支柱。
 
 ### 已发布清单（48 篇）
@@ -37,7 +37,7 @@
 | 区块 | 篇数 | slug |
 |---|---|---|
 | Guides & Teaware | 19 | five-cups-to-start-with · six-teas-one-shelf · six-types-chinese-tea-guide · gaiwan-three-fingers-one-lid · tea-storage-guide · water-for-tea · how-to-read-chinese-tea-label · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet · the-tea-year · four-dials-of-brewing · the-slurp |
-| Tea Culture | 7 | three-teas-six-rites · tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
+| Tea Culture | 8 | never-fill-the-cup · three-teas-six-rites · tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
 | Green Teas | 8 | longjing · biluochun · huangshan-maofeng · xinyang-maojian · zhuyeqing · anji-baicha · taiping-houkui · luan-guapian |
 | Oolong Teas | 5 | tieguanyin · dahongpao · shuixian · rougui · fenghuang-dancong |
 | Black Teas | 4 | lapsang-souchong · jin-jun-mei · keemun · dianhong |
@@ -52,7 +52,7 @@
 | 茶种类 · 单品 | 20+ | 22 | **已达标（已收尾，不再取题）** |
 | 茶种类 · 集合文 | 5–8 | 3（six-teas-one-shelf · the-tea-year · five-cups-to-start-with） | 2–5 |
 | 茶具（佣金主力） | 8–10 | 10（gaiwan · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet） | **已满，收口** |
-| 茶文化 | 10–15 | 7 | 3–8 |
+| 茶文化 | 10–15 | 8 | 2–7 |
 | 送礼指南（Phase 3，等 DA 权重） | 3–5 | 0 | 3–5 |
 
 **剩余合计约 27–42 篇**（中位 ~35）。按周三 + 周五每周 2 篇，约 14–21 周（3.5–5 个月）。扣除 Phase 3 送礼指南 3–5 篇（需等域名权重上来），可立即排期的约 **24–37 篇**。
@@ -61,6 +61,7 @@
 
 
 ### 已完成的历史待办（无需再处理）
+- 2026-12-11：茶文化 #8《Seven Tenths Full: Why a Chinese Host Never Fills Your Cup》发布（`tea/never-fill-the-cup/`，正文约 1,560 词）。写「斟茶七分满」：器物的物理（无把手、30–40ml、瓷的导热率约为空气的 50 倍、留两三个毫米冷瓷壁才拿得住）、满杯散热慢反而烫嘴且香气被蒸汽顶掉、续水节奏把杯子当「订阅」而不是「一份」；引袁枚《随园食单·茶酒单》1792「杯小如胡桃，壶小如香橼，每斟无一两」原文（一两＝清制约 37g／今制约 50g）；俗谚「酒满敬人，茶满欺人」「茶七酒八」对照白酒三钱杯（约 15ml，满杯仍是干杯）；文化锚为清末官场「端茶送客」，《官场现形记》里的常用桥段，落到「主人把杯子斟满两次＝送客」这句老规矩。实操五条（七分满／先客后主／低斟细流／不倒满杯／客人两指叩桌致谢）。封面为紫砂壶＋三只白瓷杯＋竹编茶盘的实拍（2304×1728，百家号 pic.rmb.bdstatic.com，vision 全分辨率核验：无文字无水印无人物非 AI），3:2 居中裁 1200×800；缩略图另取景 600×300（避开右上公道杯裁切）。Amazon 1 条（白瓷盖碗 B07FTJTBB1）。
 - 2026-12-09：茶 101 #6《The Slurp: Why Tea Tasting Starts With a Noise》发布（`tea/the-slurp/`，正文约 1,450 词）。写啜茶：三个机制（气流把茶汤打散成雾／香气经鼻后通道 retronasal 上到嗅上皮／降温），引陆羽《茶经·五之煮》「乘热连饮之，以重浊凝其下，精英浮其上。如冷，则精英随气而竭，饮啜不消亦然矣。」原文；硬数字：GB/T 23776 五项加权（绿茶 25/10/25/30/10、乌龙 20/5/30/35/10，香气＋滋味＝55–65 分）、茶叶已鉴定香气物质 600 余种、品饮温度 60–65°C；第三人称声音为替福建出口商打分二十年的评茶师「别告诉我什么味，告诉我咽下去之后还闻得到什么」；文化锚为《红楼梦》四十一回妙玉「一杯为品，二杯即是解渴的蠢物，三杯便是饮牛饮骡了」。实操五条（一小口／先降温／撮唇吸气／别吸进气管／每泡记一个词）。封面/缩略图为三只白瓷品茗杯盛茶汤＋白瓷碗湿叶底、深色湿茶盘的实拍（1280×912，百家号实拍，vision 全分辨率核验：无文字无水印无人物无 AI 痕迹），封面 3:2 居中裁切 1200×800，缩略图 2:1 取中 600×300。Amazon 1 条（白瓷盖碗 B07FTJTBB1）。
 - 2026-12-04：茶 101 #5《Bitter, Astringent, Burnt: The Four Dials That Fix a Bad Cup》发布（`tea/four-dials-of-brewing/`，正文约 1,600 词）。写四个旋钮（水温／投茶比／时间／水质）：引陆羽《茶经·五之煮》三沸原文并解释「水老」的物理解释（反复烧开＝矿物质浓缩＋溶解气体跑光）；引明·张源《茶录》1595「先茶后汤曰下投；汤半下茶，复以汤满曰中投；先汤后茶曰上投」证明明代用「投法顺序」当温度旋钮；硬数字：儿茶素占干叶 15–30%、咖啡因 2–5%、GB/T 23776 审评法 3g/150ml/5min、85°C 以上儿茶素溶出速率反超氨基酸、冷盖碗吃掉约 10°C；苦（苦）与涩（涩）分开讲——涩是唾液蛋白被结合、不是味觉，并给出「苦能化甘」成立的条件（苦味晚到且会退；焙火焦苦与沸水久泡不成立）。实操五条（秤 0.1g／两条路线二选一／定温＋可饮用水／预热器皿／前三次掐表记一个词）。封面/缩略图为铸铁壶注水入青花盖碗实拍（2016×1280，itc.cn 搜狐，vision 全分辨率核验：无文字无水印无人物），封面 3:2 居中裁切 1200×800、缩略图 2:1 顶部对齐 600×300。Amazon 1 条（定温电水壶 B005YR0F40）。
 - 2026-12-02：茶文化 #7《Three Teas, Six Rites》发布（`tea/three-teas-six-rites/`，正文约 1,170 词）。写三茶六礼：六礼出自《仪礼·士昏礼》（纳采以雁／问名／纳吉／纳征／请期／亲迎），茶是后世才进来的——引明·郎瑛《七修类稿》「种茶下子，不可移植，移植则不复生也。故女子受聘，谓之吃茶。又聘以茶为礼者，见其从一之义」全句，并指出这句植物学上是错的（茶当然可移栽），隐喻因此才成立；《红楼梦》二十五回王熙凤「你既吃了我们家的茶，怎么还不给我们家作媳妇」证明「吃茶＝受聘」已是日常语；硬数字：2024 年全国结婚登记 610 万对（较上年降约两成）。实操五条给被拉去当伴郎的外国人（双手全喝／先女方后男方／改口四秒别说话／别举手机／囍杯带回家不洗）。封面/缩略图为红色囍字瓷茶壶＋三杯＋杯中红枣桂圆实拍（1923×1280，pic.rmb.bdstatic.com，vision 全分辨率核验：无 watermark/logo/文字 overlay/人脸，囍 为瓷器纹样本身），缩略图同源居中 2:1 裁切。Amazon 1 条（白瓷盖碗 B07FTJTBB1）。

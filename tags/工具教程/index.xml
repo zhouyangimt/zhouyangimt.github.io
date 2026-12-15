@@ -10,10 +10,10 @@
 		
 		
 		
-			<lastBuildDate>Sat, 20 Jun 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://zhouyangimt.github.io/tags/%E5%B7%A5%E5%85%B7%E6%95%99%E7%A8%8B/index.xml" rel="self" type="application/rss+xml" />
-			<item>
+			<item><title>AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子</title><link>https://zhouyang.dev/posts/china-agent-ecosystem-brawl/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://zhouyang.dev/posts/china-agent-ecosystem-brawl/</guid><description>&lt;p&gt;豆包、元宝、夸克、文心、Kimi 的产品越来越像，是三股收敛力在把所有人往同一个模子里压。拆四层生态、四份账本，附一个 40 行的多模型适配层和一次本地回放。&lt;/p&gt;</description></item><item>
 				<title>Hermes Agent 深度指南 04：Cron 定时任务 — 让 AI 替你值班</title>
 				<link>https://zhouyangimt.github.io/posts/hermes-agent-cron/</link>
 				<pubDate>Sat, 20 Jun 2026 00:00:00 +0000</pubDate>

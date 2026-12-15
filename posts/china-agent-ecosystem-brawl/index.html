@@ -1,0 +1,159 @@
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R77QY66D94"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-R77QY66D94');
+</script>
+
+<!doctype html><html lang=zh-CN><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子 | zhouyang — The 25th Frame</title><meta name=description content="豆包、元宝、夸克、文心、Kimi 的产品越来越像，是三股收敛力在把所有人往同一个模子里压。拆四层生态、四份账本，附一个 40 行的多模型适配层和一次本地回放。"><link rel=canonical href=https://zhouyang.dev/posts/china-agent-ecosystem-brawl/><meta property="og:title" content="AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子 | zhouyang — The 25th Frame"><meta property="og:description" content="同一个任务四家都能做，真正分开它们的是入口、算力账单和能碰到的接口。"><meta property="og:url" content="https://zhouyang.dev/posts/china-agent-ecosystem-brawl/"><meta property="og:type" content="article"><meta property="og:site_name" content="zhouyang — The 25th Frame"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://zhouyang.dev/images/china-agent-ecosystem-layers.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子 | zhouyang — The 25th Frame"><meta name=twitter:description content="中国 Agent 生态不是模型之战，是入口之战。拆四层结构、四份账本，附可运行的多模型适配层。"><script type=application/ld+json>{"@context": "https://schema.org", "@type": "Article", "headline": "AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子", "url": "https://zhouyang.dev/posts/china-agent-ecosystem-brawl/", "datePublished": "2026-12-15T00:00:00+00:00", "dateModified": "2026-12-15T00:00:00+00:00", "author": {"@type": "Person", "name": "zhouyang"}, "description": "同一个任务四家都能做，真正分开它们的是入口、算力账单和能碰到的接口。"}</script><link rel=stylesheet href="/css/style.css?v=20260722"><link rel=stylesheet href="/css/search.css?v=1"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2636431011760510" crossorigin=anonymous></script><link rel=alternate type=application/rss+xml href=/posts/index.xml title="Tech RSS"><link rel=alternate type=application/rss+xml href=/cuisine/index.xml title="Chinese Cuisine RSS"><link rel=alternate type=application/rss+xml href=/tea/index.xml title="Chinese Tea RSS"><link rel=alternate type=application/rss+xml href=/drinks/index.xml title="Chinese Drinks RSS"></head><body><header><nav><a href=/ class=logo>zhouyang — The 25th Frame</a><div class=nav-links><a href=/>Home</a>
+<a href=/posts/>Tech</a>
+<a href=/cuisine/>Chinese Cuisine</a>
+<a href=/tea/>Tea</a>
+<a href=/drinks/>Chinese Drinks</a>
+<a href=/about/>About</a>
+<a href=/affiliate-disclosure/>Disclosure</a>
+<a href=/privacy/>Privacy</a>
+<span class=nav-search><input type=text id=search-input placeholder=Search... autocomplete=off><div id=search-results class=search-dropdown></div></span><span class=rss-links><span class=rss-label>RSS</span>
+<a href=/posts/index.xml title="Tech RSS feed — copy this link into your feed reader">Tech</a>
+<a href=/cuisine/index.xml title="Chinese Cuisine RSS feed — copy this link into your feed reader">Food</a>
+<a href=/tea/index.xml title="Chinese Tea RSS feed — copy this link into your feed reader">Tea</a>
+<a href=/drinks/index.xml title="Chinese Drinks RSS feed — copy this link into your feed reader">Chinese Drinks</a></span></div></nav></header><main><article class=single-post><header><h1>AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子</h1><div class=meta><time>2026-12-15</time>
+<span class=tags><span class=tag>AI</span><span class=tag>Agent</span><span class=tag>工具教程</span><span class=tag>编程</span></span></div></header><div class=content><h2 id="opening">选型会上的一句话</h2>
+<p>上个月陪一个做企业服务的朋友选型。他们要给销售团队配一个「一句话出报价」的东西，国内能试的 Agent 产品都开了账号，两周后他给我看对比表：功能几乎逐条对得上，价格差不到两成。</p>
+<p>最后选了哪家？他说看老板手机里装着哪个 App。</p>
+<p>这话听着像段子，但比我做的任何一张对比表都准。我花几个晚上把豆包、元宝、夸克、文心、Kimi、智谱、DeepSeek 的产品和文档过了一遍，越看越确定：这一轮乱斗的胜负不在模型，在模型上面那三层。</p>
+<h2 id="why-alike">为什么打开哪个都像一个模子</h2>
+<p>先把「同质化」说清楚。隔一两周就有一场发布会，产品截图放一起几乎分不出谁是谁：一个输入框，几个推荐任务，点进去是任务卡片，跑不动时右下角有个「接管」按钮。</p>
+<p>不是互相抄那么简单。有三股力在把所有人往同一个模子里压。</p>
+<p><strong>第一股是技术范式。</strong>2023 年的「提示词加一个函数」走到 2026 年的长任务 Agent，骨架早就收敛了：规划、调工具、看结果、修正规划。谁都在跑这条循环，差别只剩下重试策略、上下文怎么裁、失败怎么退。技术路线的选择题已经做完，剩下的全是工程题。</p>
+<p><strong>第二股是界面范式。</strong>Agent 的交互被试出来了：对话框起手，中间显示计划，长任务用卡片报进度，卡住了让人接管。这套 UI 不是审美选择，是「用户不信任」这个前提逼出来的——他得先看见你在干什么，才敢让你继续干。</p>
+<p><strong>第三股是合规。</strong>模型备案、内容审核、数据不出境、敏感词库，这几道闸门对所有厂商一样高。合规不产生差异，它只抹平差异：你能做的事我也得能做，你踩的线我也得躲。产品长得像，很大程度是因为大家被同一套规则修剪过。</p>
+<p>但「像」只发生在表面。把产品拆开看，水下完全不是一回事。</p>
+<h2 id="layers">拆成四层，才知道谁在哪</h2>
+<p><img src=/images/china-agent-ecosystem-layers.png alt="中国 Agent 生态四层结构图：入口层是豆包、元宝、夸克、文心、Kimi；平台层是扣子、阿里百炼、腾讯云 Agent 平台与 Dify 等开源框架；模型层是 DeepSeek、智谱 GLM、MiniMax、月之暗面与各家自研模型；底座是备案与内容审核、支付与小程序、企业 IM、手机厂商与车机。入口层调用编排，平台层编排调用模型层，入口层同时依托底座" width="1286" height="1039" decoding="async" loading="lazy"></p>
+<p>把这几家放进一张图里，会看到很整齐的四层：</p>
+<ul>
+<li><strong>入口层</strong>——谁拿着用户的下一个动作。豆包在抖音和手机端，元宝在微信，夸克在浏览器，文心在搜索框，Kimi 在长任务工作台。</li>
+<li><strong>平台层</strong>——谁卖编排与交付。扣子、百炼、腾讯云 Agent 平台，加上 Dify、LangGraph 这类开源框架。上一轮「零代码搭工作流」的热闹都在这层，我在<a href="/posts/dify-zero-code-workflow/">Dify 那篇</a>拆过它从第几步开始漏气。</li>
+<li><strong>模型层</strong>——谁卖 token 与权重。DeepSeek 用开源权重和低价 API 占位，智谱把 GLM 授权进手机与车机，MiniMax 做多模态与陪伴，月之暗面守长上下文，豆包、通义、文心是自己的模型自己用。</li>
+<li><strong>底座</strong>——渠道与合规。备案与内容审核、支付与小程序、企业 IM、手机厂商与车机、浏览器。</li>
+</ul>
+<p>越往下越像卖水，越往上越像赌入口。模型层的利润被价格战一层层削，平台层收编排费，入口层收流量和订阅。所以现象就很自然：模型声量最大的那家几乎不做 C 端产品，而入口最稳的几家，模型反而不是最强的——它们买得起，也等得起。</p>
+<h2 id="ledgers">四份不一样的账本</h2>
+<p>发布会上的话术都一样，账本不一样。下面这张表是我根据公开资料和产品形态推的，不是内部数据，但足够解释它们为什么做同一个功能、却往不同方向使劲。</p>
+<p style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.92em"><thead><tr style="border-bottom:1px solid #555"><th style="text-align:left;padding:8px 6px">玩家</th><th style="text-align:left;padding:8px 6px">主要入口</th><th style="text-align:left;padding:8px 6px">靠什么收钱</th><th style="text-align:left;padding:8px 6px">最怕什么</th></tr></thead><tbody><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">字节（豆包 + 扣子）</td><td style="padding:8px 6px">抖音与手机端分发</td><td style="padding:8px 6px">C 端订阅、API 与编排</td><td style="padding:8px 6px">用户把 Agent 当搜索用完就走，时长和关系都没沉淀</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">阿里（通义 + 夸克 + 百炼）</td><td style="padding:8px 6px">浏览器、云</td><td style="padding:8px 6px">云账单与模型 API</td><td style="padding:8px 6px">入口被手机厂商和超级 App 截胡，只剩卖算力</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">百度（文心）</td><td style="padding:8px 6px">搜索框</td><td style="padding:8px 6px">搜索广告迁移后的新广告位</td><td style="padding:8px 6px">搜索框被「直接给答案」掏空</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">腾讯（元宝 + 微信）</td><td style="padding:8px 6px">微信关系链、小程序、企业微信</td><td style="padding:8px 6px">生态内服务分发、云</td><td style="padding:8px 6px">Agent 在微信里跑起来却没法变现——这也是它最谨慎的原因</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">月之暗面（Kimi）</td><td style="padding:8px 6px">长任务工作台</td><td style="padding:8px 6px">订阅与 API</td><td style="padding:8px 6px">被大厂的免费长文本拖进消耗战</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">智谱（GLM）</td><td style="padding:8px 6px">手机厂商、车机、政企</td><td style="padding:8px 6px">授权费与项目制</td><td style="padding:8px 6px">终端厂商明年把模型换掉</td></tr><tr><td style="padding:8px 6px">DeepSeek</td><td style="padding:8px 6px">开源权重与 API</td><td style="padding:8px 6px">token</td><td style="padding:8px 6px">护城河薄：别人拿它的权重训出更好的模型</td></tr></tbody></table></p>
+<p>把「最怕什么」这一列连起来读，就明白为什么大家都在做通用 Agent。它是入口的保险：如果用户习惯了在别人的 Agent 里说「帮我订张票」，你的 App 就只剩下一个 API。</p>
+<h2 id="channel">真正拉开差距的是接口权限</h2>
+<p>同一个任务：「把上周的报销单填好提交」。在微信里，一句话能调起小程序、走到企业审批流；在浏览器里，只能靠模拟点击一步步填 OA 页面，页面一改版就崩；在手机端，能读通知、日历、相册，但进不了企业内网。</p>
+<p>Agent 的能力上限，大概等于模型能力乘以它能碰到的接口数。模型差 10%，用户基本感觉不到；少一个接口，任务直接失败。所以这场乱斗打到后面，比的不是谁的榜单高一分，是谁能拿到更多「可以合法调用」的接口——支付、政务、医院挂号、企业审批、车机。</p>
+<p>这也是我<a href="/posts/dingtalk-ai-coze-china-agents/">写钉钉和 Coze 那篇</a>时的感受：一个长在组织里，一个长在渠道上，能力清单差不多，能接的东西完全不同。</p>
+<h2 id="dev">独立开发者的活法：一层薄的，别押注一家</h2>
+<p>说了这么多大厂的账本，落到自己的代码上只有一条结论：不要押注任何一家。今天最便宜的那家下个月可能涨价，今天工具调用最稳的那家下季度可能改 schema。你能控制的只有中间那一层。</p>
+<p><img src=/images/china-agent-adapter-pipeline.png alt="多模型适配层流程图：业务请求进入路由，按任务给候选端点排序，候选为 DeepSeek、通义、GLM、Kimi；适配层负责解 tool_calls、修 JSON、对齐工具名；外部校验通过则返回结果并记一行账，不通过换下一个候选，候选耗尽则降级为规则兜底或转人工" width="360" height="1086" decoding="async" loading="lazy"></p>
+<p>好在国产模型的 API 基本都提供 OpenAI 兼容端点，这一层可以写得很薄。我现在的做法是一个文件、两个函数：按顺序试候选，每次调用都记账。</p>
+<pre tabindex=0><code>import os, time, httpx
+
+# 国产模型基本都提供 OpenAI 兼容端点：差异在细节，不在协议
+PROVIDERS = [
+    {"name": "deepseek", "base": "https://api.deepseek.com/v1",
+     "key": os.environ["DEEPSEEK_API_KEY"], "model": "deepseek-chat",
+     "in": 2.0, "out": 8.0},          # 单价按合同改，单位：元 / 百万 token
+    {"name": "qwen", "base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+     "key": os.environ["DASHSCOPE_API_KEY"], "model": "qwen-plus",
+     "in": 0.8, "out": 2.0},
+    {"name": "glm", "base": "https://open.bigmodel.cn/api/paas/v4",
+     "key": os.environ["ZHIPU_API_KEY"], "model": "glm-4-plus",
+     "in": 5.0, "out": 5.0},
+]
+
+def call(p, messages, tools=None, timeout=40):
+    body = {"model": p["model"], "messages": messages, "temperature": 0.2}
+    if tools:
+        body["tools"] = tools
+    t0 = time.time()
+    r = httpx.post(f'{p["base"]}/chat/completions', json=body, timeout=timeout,
+                   headers={"Authorization": f'Bearer {p["key"]}'})
+    r.raise_for_status()
+    d = r.json()
+    u = d.get("usage", {})
+    cost = (u.get("prompt_tokens", 0) * p["in"] / 1e6
+            + u.get("completion_tokens", 0) * p["out"] / 1e6)
+    return {"msg": d["choices"][0]["message"], "ms": int((time.time() - t0) * 1000),
+            "cost": round(cost, 6), "provider": p["name"]}
+
+def chat(messages, tools=None, pool=None):
+    failed = []
+    for p in pool or PROVIDERS:
+        for attempt in range(2):
+            try:
+                return call(p, messages, tools)
+            except httpx.HTTPStatusError as e:
+                if e.response.status_code &lt; 500:
+                    break                  # 4xx 是请求的问题，换家也一样
+            except (httpx.TimeoutException, httpx.ConnectError):
+                pass
+            if attempt == 0:
+                time.sleep(0.8)
+        failed.append(p["name"])
+    raise RuntimeError(f"全部候选失败: {failed}")</code></pre>
+<p>几个决定是踩过坑才加的：<code>4xx</code> 不重试、直接换家（请求本身有问题，重试没意义）；<code>5xx</code> 和超时重试一次再换；每次把 <code>usage</code> 换算成钱写进日志——国产模型价格变动快，不记账你只能等月底账单吓一跳。</p>
+<h2 id="compat">协议一样，细节不一样</h2>
+<p>同一套 OpenAI 协议，四家返回的形状能给你四种惊喜。我做了个本地回放，把常见四种塞进解析器：标准形状、参数直接给对象、工具名带 <code>functions.</code> 前缀、以及把调用写在正文里包一层 json 代码块。</p>
+<pre tabindex=0><code>import json, re
+
+def parse_calls(msg):
+    out = []
+    for tc in msg.get("tool_calls") or []:
+        fn = tc.get("function", tc)            # 有的实现不套 function 这层
+        args = fn.get("arguments")
+        if isinstance(args, str):
+            args = json.loads(args)
+        out.append((fn.get("name", "").split(".")[-1], args))
+    if out:
+        return out
+    text = msg.get("content") or ""            # 有的把调用写在正文里
+    for a, b in re.findall(r"&lt;tool_call&gt;(.*?)&lt;/tool_call&gt;|```json\s*(.*?)```", text, re.S):
+        d = json.loads(a or b)
+        out.append((d.get("name", "").split(".")[-1], d.get("arguments", d.get("parameters", {}))))
+    return out
+
+FIXTURES = {
+    "A 标准形状": {"tool_calls": [{"function": {"name": "get_weather",
+        "arguments": "{\"city\": \"上海\", \"date\": \"2026-12-15\"}"}}]},
+    "B 参数直接给对象": {"tool_calls": [{"function": {"name": "get_weather",
+        "arguments": {"city": "上海", "date": "2026-12-15"}}}]},
+    "C 名字带前缀": {"tool_calls": [{"function": {"name": "functions.get_weather",
+        "arguments": "{\"city\": \"上海\"}"}}]},
+    "D 写在正文里": {"content": "```json\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"上海\"}}\n```"},
+}
+
+for label, msg in FIXTURES.items():
+    try:
+        print(f"{label:14s} -&gt; {parse_calls(msg)}")
+    except Exception as e:
+        print(f"{label:14s} -&gt; 解析失败: {type(e).__name__}: {e}")</code></pre>
+<p>真实输出：</p>
+<pre tabindex=0><code>A 标准形状         -> [('get_weather', {'city': '上海', 'date': '2026-12-15'})]
+B 参数直接给对象      -> [('get_weather', {'city': '上海', 'date': '2026-12-15'})]
+C 名字带前缀        -> [('get_weather', {'city': '上海'})]
+D 写在正文里        -> [('get_weather', {'city': '上海'})]</code></pre>
+<p>四种全过，但如果没有那三行兜底（<code>function</code> 这层可缺、<code>arguments</code> 可能是对象、名字要去前缀），B、C、D 三种会直接抛异常。演示环境里这只是一次报错，放到定时任务里，就是每天凌晨三点的一封告警邮件。</p>
+<p>顺带一句必须做的事：解析完要校验。工具名对不对、必填参数在不在、类型对不对——不合法就当失败换下一家，别把半个 JSON 交给业务代码。<a href="/posts/ai-agent-tool-calling/">工具调用那篇</a>拆过完整往返，这里只补一句：模型给的是「建议」，落到函数上的东西必须过一道闸。</p>
+<h2 id="checklist">给自己的一张清单</h2>
+<ul>
+<li>每类任务至少两家候选，顺序写在配置里，不写死在代码里。</li>
+<li>不 import 任何一家的 SDK。模型名、端点、key 收敛到一个文件，换家只改一行。</li>
+<li>每次调用都记 usage、延迟、成功率。三个月后你会拿这份账去谈价格。</li>
+<li>工具调用自己校验，不合法就换家，别半信半疑地用。</li>
+<li>相同输入做缓存；全部候选失败时走规则兜底或转人工，别让任务静默消失。</li>
+<li>别去做通用入口。做一件具体的事，把接口权限、留痕、验收做扎实——这是<a href="/posts/vertical-agents-law-medicine-finance/">上一篇</a>的结论，在中国生态里更成立。</li>
+</ul>
+<h2 id="closing">一句话</h2>
+<p>「乱斗」这个词容易让人以为大家在拼模型。真把图摊开看，模型在最下面一层，上面三层是入口、编排、渠道，每一层都不靠榜单分胜负。同质化是表面的技术和合规收敛，分化在水下：谁能碰到哪个接口，谁的账本更长。</p>
+<p>对一个自己干活的人来说，这反而是好消息：入口之争打不到你的窄缝里。你不需要赢任何一层，你只需要换得起。</p>
+<p>下一篇（20）聊开源 Agent 里的奇行种：一群不打算做生意、只想证明某种架构能跑的项目，以及它们为什么经常比商业产品好玩。</p>
+<hr>
+<blockquote><p><strong>AI Agent 全解析系列：</strong></p><p>1. <a href="/posts/ai-agent-what-is/">AI Agent 是什么——从 LLM 到自主智能体的进化</a><br>5. <a href="/posts/ai-agent-architecture-patterns/">Agent 的架构模式：ReAct、Plan-Execute、Multi-Agent</a><br>6. <a href="/posts/ai-agent-tool-calling/">工具调用深度解析：Function Calling、MCP 协议与插件生态</a><br>11. <a href="/posts/ai-agent-frameworks-langchain-crewai-autogpt/">LangChain vs CrewAI vs AutoGPT：三个框架把复杂度藏在了哪里</a><br>15. <a href="/posts/dify-zero-code-workflow/">Dify 实战：零代码搭工作流，先从第几步开始漏气</a><br>16. <a href="/posts/dingtalk-ai-coze-china-agents/">钉钉 AI + Coze：一个长在组织里，一个长在渠道上</a><br>17. <a href="/posts/wild-agents-field-test/">疯狂又好用的 Agent 实测</a><br>18. <a href="/posts/vertical-agents-law-medicine-finance/">垂直领域 Agent：法律、医疗、金融</a><br>19. 👉 中国 Agent 生态大乱斗（本文）</p></blockquote>
+</div></article><nav class=post-nav><a href=/posts/vertical-agents-law-medicine-finance/ class=prev>← AI Agent 全解析：垂直领域 Agent——法律、医疗、金融，当错误开始带上执照</a></nav><section class=comments><h2>💬 Comments</h2><script src=https://utteranc.es/client.js repo=zhouyangimt/zhouyangimt.github.io issue-term=pathname label=comment theme=github-dark crossorigin=anonymous async></script></section></main><footer><p>&copy; 2026 zhouyang &middot; Shanghai &middot; Chasing the 25th frame</p><p class=footer-links><a href=/affiliate-disclosure/>Affiliate Disclosure</a> &middot; <a href=/privacy/>Privacy</a></p></footer><script src="/js/search.js?v=1"></script></body></html>

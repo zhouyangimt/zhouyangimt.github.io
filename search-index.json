@@ -1,5 +1,17 @@
 [
  {
+  "title": "No Sugar, No Milk: How China Decided Tea Should Taste Like Tea",
+  "url": "/tea/no-sugar-no-milk/",
+  "summary": "Chinese tea has been leaf and water for a thousand years. Lu Yu called the Tang habit of boiling it with salt, ginger and jujube ditch water. Then the English added sugar and milk, and China followed.",
+  "section": "tea",
+  "date": "2026-12-16",
+  "tags": [
+   "tea-culture",
+   "guide",
+   "history"
+  ]
+ },
+ {
   "title": "AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子",
   "url": "/posts/china-agent-ecosystem-brawl/",
   "summary": "豆包、元宝、夸克、文心、Kimi 的产品越来越像，是三股收敛力在把所有人往同一个模子里压。拆四层生态、四份账本，附一个 40 行的多模型适配层和一次本地回放。",

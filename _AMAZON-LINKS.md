@@ -1,6 +1,6 @@
 # Amazon Associates Link Ledger
 
-> Last updated: 2026-12-16
+> Last updated: 2026-12-18
 > Total unique ASINs: 88
 > Store ID: zhouyang01-20
 
@@ -47,10 +47,10 @@
 | 39 | `B08ZKTJ8NN` | Glass Teapot | t/anji-baicha-albino-green, t/huangshan-maofeng-misty-mountain, t/jin-jun-mei-golden-eyebrow, t/lid-left-open, t/luan-guapian-bare-leaf, t/taiping-houkui-monkey-chief | 2026-07-28 | `zhouyang01-20` |
 | 40 | `B08594J16T` | Huangshan Maofeng Tea | t/huangshan-maofeng-misty-mountain, t/luan-guapian-bare-leaf | 2026-07-28 | `zhouyang01-20` |
 | 41 | `B0DGPL1GNS` | Tea Pet | t/huangshan-maofeng-misty-mountain | 2026-07-28 | `zhouyang01-20` |
-| 42 | `B0FJQZNNZP` | Tea Sampler Set | t/baihao-yinzhen-silver-needle, t/five-cups-to-start-with, t/no-sugar-no-milk, t/six-types-chinese-tea-guide, t/tea-scoop | 2026-07-20 | `zhouyang01-20` |
+| 42 | `B0FJQZNNZP` | Tea Sampler Set | t/baihao-yinzhen-silver-needle, t/five-cups-to-start-with, t/no-sugar-no-milk, t/six-types-chinese-tea-guide, t/tea-scoop, t/the-table-decides | 2026-07-20 | `zhouyang01-20` |
 | 43 | `B0D9N5MQPZ` | Tieguanyin Oolong ✅ short link amzn.to/3T7FEZP normalised to /dp/ in HTML 2026-09-28 | t/tieguanyin-iron-goddess-orchid | 2026-07-15 | `zhouyang01-20` |
 | 44 | `B0DN5QWCFY` | Tieguanyin Anxi ✅ short link amzn.to/44er0T4 normalised to /dp/ in HTML 2026-09-28 | t/tieguanyin-iron-goddess-orchid | 2026-07-15 | `zhouyang01-20` |
-| 45 | `B09TNR5X93` | Ripe Puerh ✅ short link amzn.to/4vY0MAv normalised to /dp/ in HTML 2026-09-28 | t/ripe-puer-old-libraries-rain-wet-earth, t/tea-horse-road | 2026-07-22 | `zhouyang01-20` |
+| 45 | `B09TNR5X93` | Ripe Puerh ✅ short link amzn.to/4vY0MAv normalised to /dp/ in HTML 2026-09-28 | t/ripe-puer-old-libraries-rain-wet-earth, t/tea-horse-road, t/the-table-decides | 2026-07-22 | `zhouyang01-20` |
 | 46 | `B0GDDH91LS` | Puerh Cake ✅ short link amzn.to/4wDNQ2H normalised to /dp/ in HTML 2026-09-28 | t/ripe-puer-old-libraries-rain-wet-earth, t/tea-horse-road | 2026-07-22 | `zhouyang01-20` |
 | 47 | `B0F2TCLDVX` | Oriarm Xinyang Maojian Green Tea | t/xinyang-maojian-needle-leaf | 2026-08-04 | `zhouyang01-20` |
 | 48 | `B09TSKDKCL` | Govee Smart Electric Kettle | t/bai-mudan-white-peony, t/baihao-yinzhen-silver-needle, t/dahongpao-wuyi-rock-tea, t/fenghuang-dancong-phoenix-oolong, t/jin-jun-mei-golden-eyebrow, t/rougui-cinnamon-fire-wuyi, t/shou-mei-longevity-eyebrow, t/shuixian-water-sprite-wuyi, t/the-kettle, t/xinyang-maojian-needle-leaf | 2026-08-04 | `zhouyang01-20` |
@@ -66,7 +66,7 @@
 | 58 | `B0BYT2L5QF` | 2007 Big Tree Raw Pu-erh Tea Cake (380g) | t/sheng-puer-raw-aged-tea | 2026-09-09 | `zhouyang01-20` |
 | 59 | `B0DKCSX7YF` | Yiwu Raw Pu-erh Cake (357g) | t/sheng-puer-raw-aged-tea, t/tea-knife | 2026-09-09 | `zhouyang01-20` |
 | 60 | `B0894KBRQC` | SANRAN Raw Pu-erh Tea Cake (7.1oz) | t/sheng-puer-raw-aged-tea | 2026-09-09 | `zhouyang01-20` |
-| 61 | `B010RYT8VU` | Tealyra White Peony Bai Mu Tan Loose Leaf (100g) | t/bai-mudan-white-peony | 2026-09-16 | `zhouyang01-20` |
+| 61 | `B010RYT8VU` | Tealyra White Peony Bai Mu Tan Loose Leaf (100g) | t/bai-mudan-white-peony, t/the-table-decides | 2026-09-16 | `zhouyang01-20` |
 | 62 | `B0G7WGB8H1` | CHADUO Fuding White Peony 2013 Aged (150g) | t/bai-mudan-white-peony | 2026-09-16 | `zhouyang01-20` |
 | 63 | `B00GXVTA06` | Teavac Vacuum Tea Container | t/tea-storage-guide | 2026-09-23 | `zhouyang01-20` |
 | 64 | `B073713G5F` | TDS Pen (water hardness meter) | t/water-for-tea | 2026-09-25 | `zhouyang01-20` |

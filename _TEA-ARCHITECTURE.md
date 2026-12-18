@@ -25,18 +25,18 @@
 - 每篇有 zhouyang 个人叙事段落
 - 送礼指南推到 Phase 3
 
-## 当前进度（2026-12-16 更新）
+## 当前进度（2026-12-18 更新）
 
-- **已发布 50 篇**（Phase 1：7 篇 / Phase 2：43 篇）
+- **已发布 51 篇**（Phase 1：7 篇 / Phase 2：44 篇）
 - 全部 45 篇的封面与独立缩略图**均为真实照片，零占位图**（2026-09-16 补齐 8 篇封面 + 9 篇缩略图；10-28 茶刀封面取自搜狐茶刀专题实拍，vision 核验无文字无水印）
-- **下一篇：集合文 #4《The Table Decides: Which Tea Goes With Which Meal》** — 用美食板块已有的菜（点心、火锅、烤鱼、红烧肉）去配茶：为什么广式点心桌上默认是普洱／铁观音，火锅为什么配冰镇乌龙或大叶种，清蒸鱼配绿茶还是白牡丹；茶多酚／单宁与蛋白质、油脂的结合，口腔被油封住后茶汤回升的那一下；引文方向：陆羽《茶经·一之源》「茶之为用，味至寒，为饮最宜精行俭德之人」（已核），再往「饭后茶」的旧说与明清笔记里找一条有出处的（写前用 grep 站内已有引文查重，别引没用过的可疑出处）；硬数字：200 ml 茶汤 30 秒漱口后唾液蛋白沉淀（单宁计）、中国人均年茶消费约 1.6 公斤（2022 国际茶叶委员会）；第三人称声音用广州茶楼里配点心的推车阿姨或潮汕牛肉店的「配茶」老板；结尾落在一个「先吃还是先喝」的实操结论，不要落在反问上。（集合文 4/5–8）
+- **下一篇：集合文 #5《Jasmine and Its Cousins: The Scented Teas of China》** — 写花茶（茉莉花茶为主，带桂花乌龙、玳玳）：窨制工艺（茶坯吸香、一次窨制十几个小时、好的茉莉要窨六到九次）、为什么四川茶馆默认茉莉、福州茉莉花茶的出口身世、廉价茶坯如何被花香「买」成贵茶；引文方向：写前用 so.com 查一条谈窨制的旧说出处（如明·屠隆《茶说》一类），没验过不引；硬数字：福州茉莉花茶窨制技艺 2011 年入国家级非遗、茉莉花三伏天采摘、窨制次数；第三人称声音用福州茶厂窨花师傅或成都茶馆老板；结尾落在「怎么挑花茶不被香精骗」的实操判断，不落在反问上。
 - ⚠️ **单品茶支柱就此收尾**（22 篇，早已超过 20+ 目标）。第 26 篇寿眉是白茶的收口之作（银针 → 白牡丹 → 寿眉，三篇成组）。**之后不再从单品里取题**，只写茶 101 / 茶具 / 集合文 / 茶文化这四个空支柱。
 
-### 已发布清单（50 篇）
+### 已发布清单（51 篇）
 
 | 区块 | 篇数 | slug |
 |---|---|---|
-| Guides & Teaware | 19 | five-cups-to-start-with · six-teas-one-shelf · six-types-chinese-tea-guide · gaiwan-three-fingers-one-lid · tea-storage-guide · water-for-tea · how-to-read-chinese-tea-label · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet · the-tea-year · four-dials-of-brewing · the-slurp |
+| Guides & Teaware | 20 | the-table-decides · five-cups-to-start-with · six-teas-one-shelf · six-types-chinese-tea-guide · gaiwan-three-fingers-one-lid · tea-storage-guide · water-for-tea · how-to-read-chinese-tea-label · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet · the-tea-year · four-dials-of-brewing · the-slurp |
 | Tea Culture | 9 | no-sugar-no-milk · never-fill-the-cup · three-teas-six-rites · tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
 | Green Teas | 8 | longjing · biluochun · huangshan-maofeng · xinyang-maojian · zhuyeqing · anji-baicha · taiping-houkui · luan-guapian |
 | Oolong Teas | 5 | tieguanyin · dahongpao · shuixian · rougui · fenghuang-dancong |
@@ -50,7 +50,7 @@
 |---|---|---|---|
 | 茶 101（流量入口 / AdSense 主力） | 5–8 | 6（six-types · tea-storage-guide · water-for-tea · how-to-read-chinese-tea-label · four-dials-of-brewing · the-slurp） | 0–2 |
 | 茶种类 · 单品 | 20+ | 22 | **已达标（已收尾，不再取题）** |
-| 茶种类 · 集合文 | 5–8 | 3（six-teas-one-shelf · the-tea-year · five-cups-to-start-with） | 2–5 |
+| 茶种类 · 集合文 | 5–8 | 4（six-teas-one-shelf · the-tea-year · five-cups-to-start-with · the-table-decides） | 1–4 |
 | 茶具（佣金主力） | 8–10 | 10（gaiwan · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet） | **已满，收口** |
 | 茶文化 | 10–15 | 8 → 9（12-16 No Sugar, No Milk） | 1–6 |
 | 送礼指南（Phase 3，等 DA 权重） | 3–5 | 0 | 3–5 |
@@ -61,6 +61,7 @@
 
 
 ### 已完成的历史待办（无需再处理）
+- 2026-12-18：集合文 #4《The Table Decides: Which Tea Goes With Which Meal》发布（`tea/the-table-decides/`，正文约 1,756 词）。写茶与餐食搭配：广式茶楼默认普洱（引清·赵学敏《本草纲目拾遗》1765「味苦性刻，解油腻牛羊毒」）；机制段讲脂肪不溶于水、茶多酚占干叶 18–36% 与唾液富脯蛋白结合即「涩」（不是味觉），回甘／生津是同一反射，并明说茶不解脂；火锅例外段写重庆老鹰茶（毛豹皮樟，樟科非茶）与潮汕牛肉火锅配单丛；清蒸鱼配龙井／白牡丹、蟹配姜茶并引《茶经·一之源》「茶之为用，味至寒」；文化锚为苏轼《仇池笔记·论茶》「每食已，以浓茶漱口…肉在齿间，消缩脱去」整段 blockquote 原文＋英译，并点出同段首句「然暗中损人不少」；硬数字：2023 年全国茶叶产量 355 万吨（国家统计局统计公报，+6.1%）、茶多酚 18–36%、绿茶 75–85°C、茶汤 60–70°C、5g/110ml；第三人称声音为广州龙津路茶楼推车阿姨「点心咁油，唔饮普洱点得啊？」；正文含 zhouyang 叙事段（13 年 MS/Google/NVIDIA 调试＝一次只改一个变量）；结尾落在「先吃还是先喝」的实操结论（边吃边喝）；Amazon 3 条（熟普 B09TNR5X93、白牡丹 B010RYT8VU、六类茶样 B0FJQZNNZP）；封面／缩略图为广州早茶满桌点心＋玻璃茶壶实拍（3377×2048，搜狐 itc.cn，vision 全分辨率核验：无文字无水印无正脸非 AI），封面 3:2 裁 1200×800，缩略图同源另取景 600×300；已更新 tea/index.html（Guides & Teaware 段）、首页茶区（恰好 6 张）、tea/index.xml、sitemap.xml、search-index.json、tags/guide 与 tags/tea-101 卡片。
 - 2026-12-16：茶文化 #9《No Sugar, No Milk: How China Decided Tea Should Taste Like Tea》发布（`tea/no-sugar-no-milk/`，正文约 1,680 词）。写「中国茶不加糖不加奶」：唐煎茶里撒盐是常态（引《茶经·五之煮》「初沸，则水合量，调之以盐味」），陆羽在《茶经·六之饮》把加葱姜枣橘皮茱萸薄荷煮百沸骂成「斯沟渠间弃水耳，而习俗不已」（整段 blockquote 原文＋英译）；宋点茶、1391 年洪武二十四年罢造龙团改散茶撮泡 → 冲泡只需两样东西（叶与水），回甘（returning sweetness）因此只能等不能加；硬数字：1662 年凯瑟琳王后、1664 年东印度公司 2 磅 2 盎司／40 先令每磅、1784 年 Commutation Act 茶税 119%→12.5%、1700→1800 英格兰人均糖耗 4→18 磅（Mintz）、2012 年江门起家的喜茶（2016 改名，2017 上海来福士首店）、2017 年上海市消保委 51 杯奶茶最高含糖 62 克（约 14 块方糖）；第三人称声音为陕西南路茶铺老板「先喝，喝完还想加糖，再来找我」；开头为藏族厨房一碗酥油茶（盐＋牦牛酥油，不是糖），结尾按计划落在两个反问上（不写怎么做、也无 Next hook）；封面为藏族酥油茶实拍（金属壶倒进铜银高脚碗，桌上是糌粑与奶渣，1242×745，搜狐 itc.cn 2025-07 图，vision 全分辨率核验：无文字无水印无品牌无正脸非 AI），3:2 裁 1200×800；缩略图同源另取景 600×300。Amazon 1 条（六类茶样套装 B0FJQZNNZP）。已在正文加图注（篇首 caption）与全站唯一 blockquote。
 - 2026-12-11：茶文化 #8《Seven Tenths Full: Why a Chinese Host Never Fills Your Cup》发布（`tea/never-fill-the-cup/`，正文约 1,560 词）。写「斟茶七分满」：器物的物理（无把手、30–40ml、瓷的导热率约为空气的 50 倍、留两三个毫米冷瓷壁才拿得住）、满杯散热慢反而烫嘴且香气被蒸汽顶掉、续水节奏把杯子当「订阅」而不是「一份」；引袁枚《随园食单·茶酒单》1792「杯小如胡桃，壶小如香橼，每斟无一两」原文（一两＝清制约 37g／今制约 50g）；俗谚「酒满敬人，茶满欺人」「茶七酒八」对照白酒三钱杯（约 15ml，满杯仍是干杯）；文化锚为清末官场「端茶送客」，《官场现形记》里的常用桥段，落到「主人把杯子斟满两次＝送客」这句老规矩。实操五条（七分满／先客后主／低斟细流／不倒满杯／客人两指叩桌致谢）。封面为紫砂壶＋三只白瓷杯＋竹编茶盘的实拍（2304×1728，百家号 pic.rmb.bdstatic.com，vision 全分辨率核验：无文字无水印无人物非 AI），3:2 居中裁 1200×800；缩略图另取景 600×300（避开右上公道杯裁切）。Amazon 1 条（白瓷盖碗 B07FTJTBB1）。
 - 2026-12-09：茶 101 #6《The Slurp: Why Tea Tasting Starts With a Noise》发布（`tea/the-slurp/`，正文约 1,450 词）。写啜茶：三个机制（气流把茶汤打散成雾／香气经鼻后通道 retronasal 上到嗅上皮／降温），引陆羽《茶经·五之煮》「乘热连饮之，以重浊凝其下，精英浮其上。如冷，则精英随气而竭，饮啜不消亦然矣。」原文；硬数字：GB/T 23776 五项加权（绿茶 25/10/25/30/10、乌龙 20/5/30/35/10，香气＋滋味＝55–65 分）、茶叶已鉴定香气物质 600 余种、品饮温度 60–65°C；第三人称声音为替福建出口商打分二十年的评茶师「别告诉我什么味，告诉我咽下去之后还闻得到什么」；文化锚为《红楼梦》四十一回妙玉「一杯为品，二杯即是解渴的蠢物，三杯便是饮牛饮骡了」。实操五条（一小口／先降温／撮唇吸气／别吸进气管／每泡记一个词）。封面/缩略图为三只白瓷品茗杯盛茶汤＋白瓷碗湿叶底、深色湿茶盘的实拍（1280×912，百家号实拍，vision 全分辨率核验：无文字无水印无人物无 AI 痕迹），封面 3:2 居中裁切 1200×800，缩略图 2:1 取中 600×300。Amazon 1 条（白瓷盖碗 B07FTJTBB1）。

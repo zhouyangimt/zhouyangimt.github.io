@@ -43,7 +43,7 @@
 - [x] 06: 实战工作流 (2026-06-22)
 
 ## 系列：AI Agent 全解析
-**进度**: 18/23 篇
+**进度**: 19/23 篇
 
 - [x] 01: AI Agent 是什么——从 LLM 到自主智能体的进化 (2026-09-08)
 - [x] 02: Agent 的四大核心能力：规划、记忆、工具、执行 (2026-09-15)
@@ -71,7 +71,8 @@
   posts/vertical-agents-law-medicine-finance
 - [x] 19: 中国 Agent 生态大乱斗（2026-12-15）
   posts/china-agent-ecosystem-brawl
-- [ ] 20: 开源 Agent 奇行种
+- [x] 20: 开源 Agent 奇行种——七个走偏了的项目，和它们被抄走的器官（2026-12-22）
+  posts/open-source-agent-oddities
 - [ ] 21: 2026 最值得关注的 25 个 AI Agent 项目
 - [ ] 22: Agent 的测试与评估
 - [ ] 23: Agent 的未来：多模态、具身智能与 AGI 之路

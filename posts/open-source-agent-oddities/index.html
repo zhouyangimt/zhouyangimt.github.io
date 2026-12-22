@@ -1,0 +1,139 @@
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R77QY66D94"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-R77QY66D94');
+</script>
+
+<!doctype html><html lang=zh-CN><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AI Agent 全解析：开源 Agent 奇行种——七个走偏了的项目，和它们被抄走的器官 | zhouyang — The 25th Frame</title><meta name=description content="AutoGPT 变成化石，MetaGPT 把公司章程写进 prompt，SWE-agent 给模型做专用界面，Voyager 攒技能库，Agent Zero 自己造工具，MemGPT 拿分页管上下文。七个开源 Agent 为什么长成这样、哪几个特征被主流收走，附一个 30 行 ACI 压缩器实测。"><link rel=canonical href=https://zhouyang.dev/posts/open-source-agent-oddities/><meta property="og:title" content="AI Agent 全解析：开源 Agent 奇行种——七个走偏了的项目，和它们被抄走的器官 | zhouyang — The 25th Frame"><meta property="og:description" content="岛上的物种大部分会死，器官会留下来：七个开源 Agent 的怪特征，如何变成 2026 主流 Agent 的标配。"><meta property="og:url" content="https://zhouyang.dev/posts/open-source-agent-oddities/"><meta property="og:type" content="article"><meta property="og:site_name" content="zhouyang — The 25th Frame"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://zhouyang.dev/images/open-source-agent-oddities-family.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="AI Agent 全解析：开源 Agent 奇行种——七个走偏了的项目，和它们被抄走的器官 | zhouyang — The 25th Frame"><meta name=twitter:description content="岛上的物种大部分会死，器官会留下来：七个开源 Agent 的怪特征，如何变成 2026 主流 Agent 的标配。"><script type=application/ld+json>{"@context": "https://schema.org", "@type": "Article", "headline": "AI Agent 全解析：开源 Agent 奇行种——七个走偏了的项目，和它们被抄走的器官", "url": "https://zhouyang.dev/posts/open-source-agent-oddities/", "datePublished": "2026-12-22T00:00:00+00:00", "dateModified": "2026-12-22T00:00:00+00:00", "author": {"@type": "Person", "name": "zhouyang"}, "description": "岛上的物种大部分会死，器官会留下来：七个开源 Agent 的怪特征，如何变成 2026 主流 Agent 的标配。"}</script><link rel=stylesheet href="/css/style.css?v=20260722"><link rel=stylesheet href="/css/search.css?v=1"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2636431011760510" crossorigin=anonymous></script><link rel=alternate type=application/rss+xml href=/posts/index.xml title="Tech RSS"><link rel=alternate type=application/rss+xml href=/cuisine/index.xml title="Chinese Cuisine RSS"><link rel=alternate type=application/rss+xml href=/tea/index.xml title="Chinese Tea RSS"><link rel=alternate type=application/rss+xml href=/drinks/index.xml title="Chinese Drinks RSS"></head><body><header><nav><a href=/ class=logo>zhouyang — The 25th Frame</a><div class=nav-links><a href=/>Home</a>
+<a href=/posts/>Tech</a>
+<a href=/cuisine/>Chinese Cuisine</a>
+<a href=/tea/>Tea</a>
+<a href=/drinks/>Chinese Drinks</a>
+<a href=/about/>About</a>
+<a href=/affiliate-disclosure/>Disclosure</a>
+<a href=/privacy/>Privacy</a>
+<span class=nav-search><input type=text id=search-input placeholder=Search... autocomplete=off><div id=search-results class=search-dropdown></div></span><span class=rss-links><span class=rss-label>RSS</span>
+<a href=/posts/index.xml title="Tech RSS feed — copy this link into your feed reader">Tech</a>
+<a href=/cuisine/index.xml title="Chinese Cuisine RSS feed — copy this link into your feed reader">Food</a>
+<a href=/tea/index.xml title="Chinese Tea RSS feed — copy this link into your feed reader">Tea</a>
+<a href=/drinks/index.xml title="Chinese Drinks RSS feed — copy this link into your feed reader">Chinese Drinks</a></span></div></nav></header><main><article class=single-post><header><h1>AI Agent 全解析：开源 Agent 奇行种——七个走偏了的项目，和它们被抄走的器官</h1><div class=meta><time>2026-12-22</time>
+<span class=tags><span class=tag>AI</span><span class=tag>Agent</span><span class=tag>工具教程</span><span class=tag>编程</span></span></div></header><div class=content>
+<h2 id="opening">凌晨一点的 GitHub 考古</h2>
+<p>上周想找一个「工具输出怎么截断」的参考，在 GitHub 上按星标翻了一晚上，翻出两个方向完全不同的仓库群。</p>
+<p>一边是 2023 年那批明星：星标十几万，README 里写着「自主目标」「无需人类介入」，而最近一次提交停在 2024 年春天。另一边还在动，长相却完全不像我们手机上用的那种 Agent：有的把自己伪装成一家软件公司，有的让模型只能活在游戏里，还有的默认就会修改自己的工具目录。</p>
+<p>这批项目我管它们叫奇行种。它们不是失败品——恰恰相反，2026 年主流 Agent 身上最实用的几个零件，几乎都能在这批奇怪的身体里找到原型。这篇把七个物种摊开：它们当初为什么长成那样，哪一根器官后来被抄走了。</p>
+
+<h2 id="island">隔离环境里，什么都会长歪</h2>
+<p>生物地理学里有个说法叫岛屿症候群：同一物种到了隔离的岛上，体型、翅膀、胆子都会走偏——象变小，鸟不会飞，蜥蜴变壮。原因不神秘，岛上有它自己的选择压力。</p>
+<p>商业 Agent 的选择压力很清楚。用户不信任它，所以每一步权限都要批准；每一步要花钱，所以循环不能长；合规要过关，所以行为必须可预期。三条合起来，把商业产品修剪成同一个形状：一个输入框、一张计划卡片、一个接管按钮——<a href="/posts/ai-agent-vs-copilot/">这个分寸我在「选 Agent 还是选 Copilot」那篇拆过</a>。</p>
+<p>开源项目的压力完全不同。没有留存率要交，没有账单要摊，作者只想回答一个假设句：「如果让它自己写工具会怎样？」「如果把公司组织图塞进 prompt 会怎样？」于是器官长得夸张，有些根本不适合活在野外。</p>
+<p>但岛上的特征会被大陆收编。今天 Agent 里的输出截断、技能文件、自己管上下文，全都有对应的小岛。下面按出生顺序数。</p>
+<p><img src=/images/open-source-agent-oddities-family.png alt="开源 Agent 奇行种家谱：2023 年的 AutoGPT/BabyAGI 自主循环分出七个分支——MetaGPT/ChatDev 虚拟软件公司、SWE-agent/OpenHands 给模型做的界面、smolagents 代码即动作、Voyager 技能库、Agent Zero 自己造工具、Letta/MemGPT 内存分页、browser-use/Skyvern 看 DOM 不看像素；七个分支分别把章程与角色分工、截断编号报错摘要、一次写多步、可复用技能文件、运行时扩展工具、自己管上下文、结构化页面视图这些特征汇入 2026 主流 Agent" width="832" height="856" decoding="async" loading="lazy"></p>
+
+<h2 id="fossil">1. AutoGPT / BabyAGI：化石，但化石有用</h2>
+<p>2023 年 4 月，AutoGPT 几乎一夜之间冲上 GitHub 榜首。它干的事现在看朴素得可笑：给模型一个目标，让它把目标拆成任务清单，取第一条去执行，把结果扔回去，再列一遍清单。</p>
+<p>它没有像样的工具，没有验收，没有预算。所以结局在当年就被人吐槽烂了：跑十分钟，烧掉几美元，交回一篇看着很像样的总结，但你不敢用。</p>
+<p>BabyAGI 后来把整套循环缩回一百来行。这个「往回缩」比它的星标更有价值，它给出一个结论：<strong>自主性不是复杂度的函数</strong>。拆任务、排队、执行三步几十行就写完，难的是拆完之后谁来验收——<a href="/posts/wild-agents-field-test/">实测那篇里两件干完、三件翻车</a>，翻的三件全栽在这一步。</p>
+<p>顺带说一句现在打开 AutoGPT 仓库的感受：首页是一套积木式平台的文档，可视化编排、块、连接器。它进化的方向成了别人搭工作流的底座，跟当年「给个目标自己干到底」的叙事已经不是同一个项目。2023 年那批自主 Agent 多数停在 2024 年，它们留下的不是代码，是一个问题：下一步该由谁决定。</p>
+
+<h2 id="company">2. MetaGPT / ChatDev：把公司章程写进 prompt</h2>
+<p>这两个是 2023 年最奇怪的一对。MetaGPT 的论文标题直接写成 Code = SOP(Team)：把一家软件公司的标准作业程序写进上下文，给模型派产品经理、架构师、项目经理、工程师、QA 的角色，每个角色输出结构化产物——需求文档、接口定义、设计、代码、测试——下一个角色读上一个的产物，再干自己那一段。</p>
+<p>ChatDev 更戏剧化：把瀑布流变成一场会。设计、编码、测试、文档四个阶段，CEO、CTO、程序员、评审、测试各坐一把椅子，角色之间互相发言，聊天记录留下来当「可解释性证据」。</p>
+<p>为什么看起来真：角色分工本质是切上下文。一个人写整条需求→设计→代码会越写越飘；切给六个角色，每个角色只看自己那份 SOP 和上一个产物，单次任务短到模型能做好。</p>
+<p>为什么又假：角色之间交接的是自然语言。像传话游戏，需求文档里的硬约束过三道手就变成一个形容词，等到测试角色手上只剩一句乐观的摘要。测试角色还是同一个模型在给自己打分，最容易产出的输出就是「所有测试通过」。</p>
+<p>留下来的器官是分工与 SOP，不是角色扮演。今天多 Agent 编排里的 subagent、每个子 agent 一段职责加一份输入输出契约，是同一件事去掉表演后的工业版本。</p>
+
+<h2 id="aci">3. SWE-agent / OpenHands：专门给模型做一张界面</h2>
+<p>SWE-agent 最要紧的贡献不在模型，在它提出的 ACI，Agent-Computer Interface。论文的态度很明确：别把人类用的 shell 原样塞给模型，给它另做一套界面。</p>
+<p>动作都很朴素：文件查看器一次只给一百行，带行号，能上下翻；编辑不用 sed，用专门的命令，改完自动跑 linter，语法错当场打回来；搜索命令的输出截断到几十行；每次观察都带着「这是第几行、还剩多少行没看」。</p>
+<p>为什么有效：模型对「第 412 行」这种定位的可靠性，远高于对五百行文本里某句话的位置记忆。人看五百行 diff 可以不漏，模型看五百行 diff 只记得住最后一行。</p>
+<p>OpenHands（原 OpenDevin）走另一条腿：把终端、浏览器、编辑器塞进一个沙箱 runtime，动作直接以代码执行，也就是 CodeAct。它真正的价值是可复现——同一套环境，失败了能重放，重放出来的轨迹还能当数据。</p>
+<p>这是七个里被抄得最彻底的一个。今天打开任何一个 coding agent，输出截断、报错摘要、编辑后自检，都是这套 ACI 的直系后代。</p>
+<p><img src=/images/open-source-agent-aci-loop.png alt="给模型的界面循环图：模型给出下一条命令，沙盒执行器运行后看退出码；成功则截断到 N 行并编号，失败则折叠回溯只保留最后栈帧与异常行，结果作为观察写回上下文，再决定下一条命令；上下文窗口超预算时压缩历史或重置" width="425" height="874" decoding="async" loading="lazy"></p>
+<p>我把这个思路抄成了一个三十行的函数，拿三种命令各跑一遍：一个报 FileNotFoundError 的脚本、一次几百行的目录列表、一个一行崩溃的表达式。</p>
+<pre tabindex=0><code>import re, subprocess
+
+LIMIT = 10
+
+def aci(cmd):
+    &quot;&quot;&quot;把命令输出裁成模型能看懂的样子：成功给编号头段，失败只留最后一帧。&quot;&quot;&quot;
+    p = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=20)
+    raw = (p.stdout + p.stderr).splitlines()
+    frames = [l for l in raw if l.lstrip().startswith(&#x27;File &quot;&#x27;)]
+    if p.returncode and frames:
+        exc = next((l.strip() for l in reversed(raw)
+                    if re.match(r&quot;^\w*(Error|Exception)&quot;, l.strip())), &quot;&quot;)
+        view = &quot;\n&quot;.join([
+            f&quot;FAIL exit={p.returncode}&quot;,
+            f&quot;  最后栈帧: {frames[-1].strip()}&quot;,
+            f&quot;  异常: {exc}&quot;,
+            f&quot;  折叠 {len(raw)} 行回溯（{len(frames)} 帧）&quot;,
+        ])
+    else:
+        view = &quot;\n&quot;.join(f&quot;{i+1:3d}| {l[:120]}&quot; for i, l in enumerate(raw[:LIMIT]))
+        if len(raw) &gt; LIMIT:
+            view += f&quot;\n     ... 省略 {len(raw) - LIMIT} 行&quot;
+    return view, len(&quot;\n&quot;.join(raw)), len(view)
+
+for cmd in [&quot;python3 buggy.py&quot;, &quot;ls -la /usr/bin | head -60&quot;, &quot;python3 -c &#x27;print(1/0)&#x27;&quot;]:
+    view, before, after = aci(cmd)
+    print(f&quot;$ {cmd}\n{view}\n[原始 {before} 字符 → 喂给模型 {after} 字符]\n&quot;)</code></pre>
+<p>真实输出：</p>
+<pre tabindex=0><code>$ python3 buggy.py
+FAIL exit=1
+  最后栈帧: File &quot;/tmp/aci_demo/buggy.py&quot;, line 4, in load
+  异常: FileNotFoundError: [Errno 2] No such file or directory: &#x27;orders.json&#x27;
+  折叠 8 行回溯（2 帧）
+[原始 315 字符 → 喂给模型 158 字符]
+
+$ ls -la /usr/bin | head -60
+  1| total 407756
+  2| drwxr-xr-x  2 root root        36864 Sep  2 17:14 .
+  3| drwxr-xr-x 12 root root         4096 Apr 23  2024 ..
+  4| -rwxr-xr-x  1 root root        55744 Jun 23  2025 [
+  5| -rwxr-xr-x  1 root root        18744 Aug 15  2025 aa-enabled
+  6| -rwxr-xr-x  1 root root        18744 Aug 15  2025 aa-exec
+  7| -rwxr-xr-x  1 root root        18736 Aug 15  2025 aa-features-abi
+  8| -rwxr-xr-x  1 root root         1622 May  5  2026 acpidbg
+  9| -rwxr-xr-x  1 root root        14920 Apr  8  2024 acpi_listen
+ 10| -rwxr-xr-x  1 root root        16422 Jan  6  2026 add-apt-repository
+     ... 省略 50 行
+[原始 3792 字符 → 喂给模型 610 字符]
+
+$ python3 -c &#x27;print(1/0)&#x27;
+FAIL exit=1
+  最后栈帧: File &quot;&lt;string&gt;&quot;, line 1, in &lt;module&gt;
+  异常: ZeroDivisionError: division by zero
+  折叠 3 行回溯（1 帧）
+[原始 109 字符 → 喂给模型 114 字符]</code></pre>
+<p>三段结果：3.8k 字符的目录列表压到 610 字符；八行回溯压成四行，只留最后一帧和异常类型，下一步要看哪个文件、第几行、缺什么文件全在里面。第三种没省字符（109 → 114），省的是「猜哪一行要紧」的确定性——短输出不值得压缩，值得压缩的是模型要费力气找重点的那种输出。</p>
+<p>这段代码里没有任何模型，它只做形状转换。这也正是 ACI 的意思：先改界面，再谈换模型。</p>
+
+<h2 id="organs">4. 剩下四个：代码当动作、技能库、自己造工具、内存分页</h2>
+<p><strong>smolagents</strong>（HuggingFace）——动作空间不是 JSON 工具调用，是 Python 代码块。调一个工具要一个回合、每回合把上下文重抄一遍；调五次就是五个回合。写成一段带 if 和 for 的代码，一个回合完事，官方给的对比口径是步数少三成左右。代价是必须沙箱：模型写的是任意代码，不是受限的 JSON。</p>
+<p><strong>Voyager</strong>——一个活在 Minecraft 里的终身学习智能体。三个零件：自动课程，自己给自己出越来越难的题；技能库，把验证通过的行为存成可执行代码，用描述检索、按需加载；自我反思，死了或失败了就读环境反馈改代码。最反直觉的一点：它的记忆不是向量化的文本，是一堆能跑的 JS 函数加一句说明。今天各种 skills 目录「一个可执行脚本加一段说明」，结构上和它在游戏里攒的技能库是同一个东西。</p>
+<p><strong>Agent Zero</strong>——默认就是一个会写工具的工具。发现能力缺口，往 tools/ 写一个 Python 文件，下一轮循环就能调；能 fork 子 agent 去跑子任务；全部跑在 Docker 里。风险也明摆着：一个能改自己工具集的智能体，一条提示注入就能变成任意代码执行。它是七个里最自由、也最需要隔离的一个。</p>
+<p><strong>Letta</strong>（原 MemGPT）——把上下文窗口当内存、外部存储当硬盘，给模型 memory_insert、memory_replace 这类工具，让它自己分页换入换出：人设和当前目标常驻核心内存，老对话和资料留在归档里按需检索。今天人人都在说的上下文压缩、让 agent 自己管记忆，出处就在这条线。</p>
+<p>还有一个浏览器分支值得单独说：browser-use 读的是无障碍树和 DOM 结构，给模型一张结构化的页面视图；Skyvern 更多靠截图加视觉定位，给模型一双眼睛。前者便宜稳定，碰到 canvas 就瞎；后者慢，但没语义的界面它也能点。</p>
+
+<h2 id="table">被抄走的器官，一张表</h2>
+<p style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.92em"><thead><tr style="border-bottom:1px solid #555"><th style="text-align:left;padding:8px 6px">器官</th><th style="text-align:left;padding:8px 6px">最早把它做扎实的</th><th style="text-align:left;padding:8px 6px">2026 在哪见得到</th></tr></thead><tbody><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">给模型做的工具界面（截断 / 编号 / 自检反馈）</td><td style="padding:8px 6px">SWE-agent</td><td style="padding:8px 6px">几乎所有 coding agent 的默认行为</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">把动作写成代码</td><td style="padding:8px 6px">CodeAct / OpenHands、smolagents</td><td style="padding:8px 6px">模型厂商的 code 模式、本地 agent</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">技能库（可执行文件 + 一句说明）</td><td style="padding:8px 6px">Voyager</td><td style="padding:8px 6px">skills 目录、插件市场</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">组织分工与 SOP</td><td style="padding:8px 6px">MetaGPT、ChatDev</td><td style="padding:8px 6px">subagent 编排</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">自己管理上下文</td><td style="padding:8px 6px">MemGPT / Letta</td><td style="padding:8px 6px">上下文压缩、记忆工具</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">运行时造工具</td><td style="padding:8px 6px">Agent Zero</td><td style="padding:8px 6px">MCP 动态注册、沙箱 agent</td></tr><tr style="border-bottom:1px solid #333"><td style="padding:8px 6px">结构化页面视图</td><td style="padding:8px 6px">browser-use</td><td style="padding:8px 6px">浏览器 Agent 默认读 DOM</td></tr></tbody></table></p>
+<p>竖着读这张表能看到路径：先在没人管的小项目里长出一个器官，两三年后变成框架的标准接口，再往后变成文档里一句不用解释的默认行为。</p>
+
+<h2 id="lessons">给自己留三句话</h2>
+<ul>
+<li><strong>抄器官，别抄房子。</strong>把 MetaGPT 整套角色扮演搬进生产，光交接损耗就够你受；但从 SWE-agent 抄走的截断规则，五十行代码能省一半上下文。</li>
+<li><strong>先修界面，再换模型。</strong>同一个模型，把工具输出从原始 stdout 改成「编号 + 最后栈帧 + 异常」，成功率的变化通常比换一档模型明显，也更便宜。</li>
+<li><strong>能自己写工具的，一律进沙箱。</strong>Voyager 的教训在游戏里最便宜，Agent Zero 是最好用的提醒：越会改自己的项目，越别给它宿主机。</li>
+</ul>
+<p>读这类仓库也有个顺序：先翻 tools/ 和 prompt，再看 README。README 讲愿景，tools/ 讲它真正会哪几件事——判断一个开源 Agent 值不值得试，这是最快的捷径。</p>
+
+<h2 id="closing">奇行种不需要活下来</h2>
+<p>岛上的物种大半会死，器官却会留下来。AutoGPT 的循环没人照搬，MetaGPT 的角色扮演渐渐变成编排框架里的 subagent，SWE-agent 的界面进了每个 coding agent，Voyager 的技能文件变成技能目录，MemGPT 的分页变成上下文管理的默认话题。</p>
+<p>发布会告诉你这个行业现在在做什么；这些仓库告诉你它还能怎么做。一年花两个晚上翻一遍，比读十篇分析值。</p>
+<p>下一篇（21）不再逐个报项目，而是给一份清单：2026 最值得关注的 25 个 AI Agent 项目。今天这张家谱，届时要换成一张待办。</p>
+<hr><blockquote><p><strong>AI Agent 全解析系列：</strong></p><p>1. <a href="/posts/ai-agent-what-is/">AI Agent 是什么——从 LLM 到自主智能体的进化</a><br>5. <a href="/posts/ai-agent-architecture-patterns/">Agent 的架构模式：ReAct、Plan-Execute、Multi-Agent</a><br>6. <a href="/posts/ai-agent-tool-calling/">工具调用深度解析：Function Calling、MCP 协议与插件生态</a><br>11. <a href="/posts/ai-agent-frameworks-langchain-crewai-autogpt/">LangChain vs CrewAI vs AutoGPT：三个框架把复杂度藏在了哪里</a><br>15. <a href="/posts/dify-zero-code-workflow/">Dify 实战：零代码搭工作流，先从第几步开始漏气</a><br>16. <a href="/posts/dingtalk-ai-coze-china-agents/">钉钉 AI + Coze：一个长在组织里，一个长在渠道上</a><br>17. <a href="/posts/wild-agents-field-test/">疯狂又好用的 Agent 实测</a><br>18. <a href="/posts/vertical-agents-law-medicine-finance/">垂直领域 Agent：法律、医疗、金融</a><br>19. <a href="/posts/china-agent-ecosystem-brawl/">中国 Agent 生态大乱斗</a><br>20. 👉 开源 Agent 奇行种（本文）</p></blockquote>
+</div></article><nav class=post-nav><a href=/posts/china-agent-ecosystem-brawl/ class=prev>← AI Agent 全解析：中国 Agent 生态大乱斗——四家在抢入口，一群人在卖铲子</a></nav><section class=comments><h2>💬 Comments</h2><script src=https://utteranc.es/client.js repo=zhouyangimt/zhouyangimt.github.io issue-term=pathname label=comment theme=github-dark crossorigin=anonymous async></script></section></main><footer><p>&copy; 2026 zhouyang &middot; Shanghai &middot; Chasing the 25th frame</p><p class=footer-links><a href=/affiliate-disclosure/>Affiliate Disclosure</a> &middot; <a href=/privacy/>Privacy</a></p></footer><script src="/js/search.js?v=1"></script></body></html>

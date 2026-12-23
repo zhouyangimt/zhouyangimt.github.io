@@ -36,13 +36,13 @@
 | 28 | `B0CQL2T1ZL` | Wok Spatula 17in | c/wok-guide | 2026-07-22 | `zhouyang01-20` |
 | 29 | `B07KVH87K7` | Wok Spatula 14.7in | c/wok-guide | 2026-07-22 | `zhouyang01-20` |
 | 30 | `B098R79V6M` | Wok Burner Ring | c/wok-guide | 2026-07-22 | `zhouyang01-20` |
-| 31 | `B005YR0F40` | Variable Temp Kettle | t/anji-baicha-albino-green, t/biluochun-green-snail-spring, t/four-dials-of-brewing, t/gaiwan-three-fingers-one-lid, t/keemun-english-breakfast, t/lapsang-souchong-accidental-black-tea, t/luan-guapian-bare-leaf, t/ripe-puer-old-libraries-rain-wet-earth, t/six-types-chinese-tea-guide, t/taiping-houkui-monkey-chief, t/tea-horse-road, t/the-kettle, t/tieguanyin-iron-goddess-orchid, t/water-for-tea, t/zhuyeqing-bamboo-leaf-mountain, t/jasmine-and-its-cousins | 2026-07-15 | `zhouyang01-20` |
+| 31 | `B005YR0F40` | Variable Temp Kettle | t/anji-baicha-albino-green, t/biluochun-green-snail-spring, t/four-dials-of-brewing, t/gaiwan-three-fingers-one-lid, t/jasmine-and-its-cousins, t/keemun-english-breakfast, t/lapsang-souchong-accidental-black-tea, t/luan-guapian-bare-leaf, t/ripe-puer-old-libraries-rain-wet-earth, t/six-types-chinese-tea-guide, t/taiping-houkui-monkey-chief, t/tea-horse-road, t/the-kettle, t/tieguanyin-iron-goddess-orchid, t/water-for-tea, t/zhuyeqing-bamboo-leaf-mountain | 2026-07-15 | `zhouyang01-20` |
 | 32 | `B08592S282` | BiLuoChun Tea | t/biluochun-green-snail-spring | 2026-07-28 | `zhouyang01-20` |
 | 33 | `B0CNS8DMGM` | Yixing Clay Teapot ⚠️ 404 — listing dead since 2026-08-17, link still live in article, needs replacement or removal | t/dahongpao-wuyi-rock-tea | 2026-07-30 | `zhouyang01-20` |
 | 34 | `B0CKY7KSCV` | Variable Temp Kettle (Elite Gourmet) | t/huangshan-maofeng-misty-mountain | 2026-07-28 | `zhouyang01-20` |
 | 35 | `B0CQRTGM73` | Gaiwan Set ⚠️ removed from site 2026-09, ledger row kept for history | t/dahongpao, t/shuixian | 2026-07-30 | `zhouyang01-20` |
 | 36 | `B00CEC77EM` | Da Hong Pao Oolong ⚠️ 404 — listing dead since 2026-08-17, link still live in article, needs replacement or removal | t/dahongpao-wuyi-rock-tea | 2026-07-30 | `zhouyang01-20` |
-| 37 | `B07FTJTBB1` | Gaiwan | t/five-cups-to-start-with, t/gaiwan-three-fingers-one-lid, t/jin-jun-mei-golden-eyebrow, t/never-fill-the-cup, t/ripe-puer-old-libraries-rain-wet-earth, t/the-slurp, t/three-teas-six-rites, t/tieguanyin-iron-goddess-orchid, t/jasmine-and-its-cousins | 2026-07-15 | `zhouyang01-20` |
+| 37 | `B07FTJTBB1` | Gaiwan | t/five-cups-to-start-with, t/gaiwan-three-fingers-one-lid, t/jasmine-and-its-cousins, t/jin-jun-mei-golden-eyebrow, t/never-fill-the-cup, t/ripe-puer-old-libraries-rain-wet-earth, t/the-slurp, t/three-teas-six-rites, t/tieguanyin-iron-goddess-orchid | 2026-07-15 | `zhouyang01-20` |
 | 38 | `B0BDZ4GKM8` | Tea Tray | t/gaiwan-three-fingers-one-lid, t/six-teas-one-shelf, t/tea-chan-one-cup, t/tea-horse-road | 2026-07-15 | `zhouyang01-20` |
 | 39 | `B08ZKTJ8NN` | Glass Teapot | t/anji-baicha-albino-green, t/huangshan-maofeng-misty-mountain, t/jin-jun-mei-golden-eyebrow, t/lid-left-open, t/luan-guapian-bare-leaf, t/taiping-houkui-monkey-chief | 2026-07-28 | `zhouyang01-20` |
 | 40 | `B08594J16T` | Huangshan Maofeng Tea | t/huangshan-maofeng-misty-mountain, t/luan-guapian-bare-leaf | 2026-07-28 | `zhouyang01-20` |
@@ -118,7 +118,7 @@ Amazon requires 3 qualifying sales within 180 days of first referral.
 |-----------|------|-----------|
 | First ASINs registered | 2026-07-15 | Day 0 |
 | 180-day deadline | **2027-01-11** | — |
-| Today (2026-12-16) | Day 154 | 26 days remaining |
+| Today (2026-12-23) | Day 161 | 19 days remaining |
 
 ## Notes
 

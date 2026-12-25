@@ -25,19 +25,20 @@
 - 每篇有 zhouyang 个人叙事段落
 - 送礼指南推到 Phase 3
 
-## 当前进度（2026-12-23 更新）
+## 当前进度（2026-12-25 更新）
 
-- **已发布 52 篇**（Phase 1：7 篇 / Phase 2：45 篇）
+- **已发布 53 篇**（Phase 1：7 篇 / Phase 2：46 篇）
 - 全部 45 篇的封面与独立缩略图**均为真实照片，零占位图**（2026-09-16 补齐 8 篇封面 + 9 篇缩略图；10-28 茶刀封面取自搜狐茶刀专题实拍，vision 核验无文字无水印）
-- **下一篇：茶文化 #10《Eat Tea》— 吃茶去（赵州从谂）**：赵州观音院 那句「吃茶去」的 公案（曾到／不曾到／院主 三 段，出处 应在 《五灯会元》卷四 或 《赵州禅师语录》——写前用 so.com 核对原文，未核对不引，引文用 blockquote 原文＋英译）；机制／制度段写 唐代 禅寺 为什么 把 茶 变成 日课（坐禅 昏睡、制药石，需要 一 样 提神 又 不 醉 的 东西；《禅苑清规》 一 类 清规 里 的 点茶／汤 会 条目）；硬数字方向：赵州从谂 生卒 778–897、住 赵州 观音院 约 40 年、禅门 清规 成书年代；第三人称声音用 柏林禅寺（赵州 祖庭）常住 或 茶头；文化锚 落在「吃 茶」这个词 至今 还 在 汉语 里 当 「喝 水／歇 会 儿」用；结尾落 实操（在 家 怎么 照 寺院 的 规矩 泡 一 碗 粗 茶，或者 去 柏林禅寺 该 怎么 喝），不要落在反问上；Amazon 少 放（禅茶 是 文化 重 篇，1 条 即可）。
+- **下一篇：茶文化 #11《The Book That Taught China to Drink Tea》— 陆羽《茶经》**：写 世界 第一 部 茶书 与 它 的 作者。开场 落在 陆羽 身世（733–804，弃婴，竟陵 龙盖寺 智积禅师 养大，在 寺院 厨房 学会 煮水）；机制／文本段 拆 三卷十节（一之源「茶者，南方之嘉木也」开篇、五之煮 三沸 与 水的 等级、四之器 二十四 器），引《茶经》原文 —— 首选「一之源」开篇 与 「六之饮」九难 或 「四之器」某 器 条（《六之饮》九难 已 在 11-25 洗茶 那篇 引过 一部分，本篇 要 换 一段 没 引 过 的，如 「二之具」采茶 用具 条 或 「五之煮」水 的 次序 「山水上，江水中，井水下」）；写前 用 so.com 或 百度百科 核对 原文（browser_navigate 可 过 百度/360，ctext 与 wikisource 在 本机 被 墙）；硬数字方向：《茶经》约 7000 字、成书 760s–780、陆羽 733–804、唐 煎茶 加盐 的 实物 证据、宋代 茶书 数量、2022 UNESCO 制茶 技艺 名录 中 陆羽 的 位置；第三人称声音 可 用 陆羽 研究者／湖州 杼山 陆羽 墓 或 茶史 学者 的 一句 话；文化锚 落在「茶」这个 字 与 「茶经 之后 茶 才 从 药 变 成 饮」；结尾 落 实操（照 茶经 的 五之煮 用 现代 器具 复刻 一 釜 唐 煎茶：碾 茶、加 一点 盐、看 三沸），不要 落 在 反问上；Amazon 可 放 1–2 条（定温 电壶 B005YR0F40 / 六类 茶样 B0FJQZNNZP）。
+  - 已读：本篇 12-25 发布，`tea/eat-tea-zhaozhou/`（正文约 1,714 词）；文末 hook 已 写成 "Next: The Book That Taught China to Drink Tea."，与 上面 的 选题 一致。
   - 已读：本篇 12-23 发布，`tea/jasmine-and-its-cousins/`；下 一篇 的 hook 已 在 文末 写成 "Next: Eat Tea..."，与 上面 的 选题 一致。
 
-### 已发布清单（52 篇）
+### 已发布清单（53 篇）
 
 | 区块 | 篇数 | slug |
 |---|---|---|
 | Guides & Teaware | 21 | the-table-decides · five-cups-to-start-with · six-teas-one-shelf · six-types-chinese-tea-guide · jasmine-and-its-cousins · gaiwan-three-fingers-one-lid · tea-storage-guide · water-for-tea · how-to-read-chinese-tea-label · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet · the-tea-year · four-dials-of-brewing · the-slurp |
-| Tea Culture | 9 | no-sugar-no-milk · never-fill-the-cup · three-teas-six-rites · tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
+| Tea Culture | 10 | eat-tea-zhaozhou · no-sugar-no-milk · never-fill-the-cup · three-teas-six-rites · tea-chan-one-cup · tea-horse-road · two-finger-knock · lid-left-open · yixing-pot-never-wash · first-pour-rinse |
 | Green Teas | 8 | longjing · biluochun · huangshan-maofeng · xinyang-maojian · zhuyeqing · anji-baicha · taiping-houkui · luan-guapian |
 | Oolong Teas | 5 | tieguanyin · dahongpao · shuixian · rougui · fenghuang-dancong |
 | Black Teas | 4 | lapsang-souchong · jin-jun-mei · keemun · dianhong |
@@ -52,7 +53,7 @@
 | 茶种类 · 单品 | 20+ | 22 | **已达标（已收尾，不再取题）** |
 | 茶种类 · 集合文 | 5–8 | 5（six-teas-one-shelf · the-tea-year · five-cups-to-start-with · the-table-decides · jasmine-and-its-cousins） | 0–3 |
 | 茶具（佣金主力） | 8–10 | 10（gaiwan · the-kettle · fairness-cup · tasting-cup · tea-tray · tea-strainer · tea-towel · tea-scoop · tea-knife · tea-pet） | **已满，收口** |
-| 茶文化 | 10–15 | 8 → 9（12-16 No Sugar, No Milk） | 1–6 |
+| 茶文化 | 10–15 | 10（12-25 Eat Tea） | 0–5 |
 | 送礼指南（Phase 3，等 DA 权重） | 3–5 | 0 | 3–5 |
 
 **剩余合计约 26–41 篇**（中位 ~35）。按周三 + 周五每周 2 篇，约 14–21 周（3.5–5 个月）。扣除 Phase 3 送礼指南 3–5 篇（需等域名权重上来），可立即排期的约 **24–37 篇**。
@@ -61,6 +62,7 @@
 
 
 ### 已完成的历史待办（无需再处理）
+- 2026-12-25：茶文化 #10《Eat Tea: Why a Ninth-Century Monk Answered Every Question the Same Way》发布（`tea/eat-tea-zhaozhou/`，正文约 1,714 词）。写赵州从谂「吃茶去」：开场为 730 年代 泰山 灵岩寺 夜坐（据 《封氏闻见记》 卷六 复原）；公案 段 引 《五灯会元》 卷四 三段 原文 blockquote＋英译（曾到／不曾到／院主，1252 年 成书），并 说明 禅院 等级 与 「管家也 一样」；机制 段 引 《封氏闻见记》「学禅务于不寐，又不夕食，皆许其饮茶」 证明 茶 先 是 提神 药（干叶 咖啡因 2–5%）；制度段 写 宋 《禅苑清规》1103 设 「茶头」、日历 有 「茶汤」；「吃」字 段 讲 唐 煎茶 带 粉末、宋 点茶 连 沫 喝（所以 是 吃）、1391 洪武 罢 龙团 改 散茶 才 变 喝，闽南／潮汕 「食茶」 存活；陆羽 弃婴 龙盖寺 智积 禅师 养大；文化锚 写 「吃茶去」 作 汉语 惯用语（＝别想了，坐下 喝 一口）、赵朴初 「七碗受至味，一壶得真趣。空持千百偈，不如吃茶去。」（为 陈彬藩《茶经新篇》 题）、日语 喫茶店、柏林禅寺 1993 年 7 月 净慧 长老 首届 生活禅夏令营（2013 第 20 届）；实操 三条（不能端走 的 粗瓷 碗 200–300ml／3g 对 300ml、95–100°C 沸水 2–3 分钟 不用 洗茶，与 绿茶 85°C 相反 并 链 到 four-dials／一 碗 一 续 就 停）＋ 去 柏林禅寺 的 交通；Amazon 1 条（六类 茶样 B0FJQZNNZP）；封面／缩略图 为 柏林禅寺 赵州塔 实拍（搜狐 itc.cn 2024-12 专题 2000×1333，vision 全分辨率 核验：无 文字 无 水印 无 正脸 非 AI），封面 1200×800 3:2 居中 裁切（q86, 188KB）、缩略图 为 塔 上部 檐层 600×300 2:1 取景（q88, 28KB）；已更新 tea/index.html（Tea Culture 段 首位）、首页茶区（恰好 6 张，删 four-dials-of-brewing）、tea/index.xml（53 条，ET 解析 通过）、sitemap.xml、search-index.json（299）。
 - 2026-12-23：集合文 #5《Jasmine and Its Cousins: The Scented Teas of China》发布（`tea/jasmine-and-its-cousins/`，正文约 1,890 词）。写花茶：福州 四 点 开工 的 窨制 车间（花 在 夜间 开，采摘 后 当夜 必须 用完）、茶坯 是 烤 到 半 哑 的 烘青（香 的 余地）、一窨 ≈ 40 kg 鲜花 / 100 kg 茶坯、特级 茉莉银针 六 到 八 窨（一 斤 干茶 走 过 三 斤 花）；引明·钱椿年编／顾元庆辑《茶谱》(1540s) 窨花 段 整段 blockquote 原文＋英译（「三停茶叶一停花始称」，并 指出 原文 一次 列 了 九 种 香花 ＝ 花茶 家族 名单）；亲戚段 写 桂花乌龙（香 分子 重、慢 放，市面 多 为 加 香 或 拌 干花）、白兰 打底（Michelia alba，廉价 花茶 用来 撑 香）、玳玳花（代代 结果 两 年）、珠兰／栀子；文化锚 写 北京 硬 水 与 香片（吴裕泰 1887）、成都 茶馆 的 三花＝三级；硬数字：2011 福州茉莉花茶窨制技艺 入 国家级 非遗、2022-11 UNESCO 中国 传统 制茶 技艺 44 项 入 代表作 名录；第三人称声音 为 福州 窨花 师傅「花吐香就那么几个钟头，你要在场的」；正文 含 zhouyang 叙事段（13 年 MS/Google/NVIDIA＝把 窨制 当 有 容量 上限 的 流水线）；实操 落在 五 条 辨 香精 判断（干茶 香 要 低、喝 完 还 在、冷 了 不 变 皂、配料 表 只有 茶 与 茉莉、问 几 窨）＋ 85–90°C、3g/150ml、不 闷；Amazon 2 条（白瓷盖碗 B07FTJTBB1、定温电水壶 B005YR0F40）；封面／缩略图 为 茉莉花田 采摘 实拍（5246×3726，搜狐 itc.cn，vision 全分辨率 核验：无文字 无水印 无 正脸 非 AI），1200×800 3:2 居中 裁切（q52, 185KB）／ 600×300 2:1 另 取景（59KB）；已更新 tea/index.html（Guides & Teaware 段）、首页茶区（恰好 6 张，删 三茶六礼）、tea/index.xml（52 条）、sitemap.xml、search-index.json（298）、tags/tea-101 与 tags/fujian 卡片。
 - 2026-12-18：集合文 #4《The Table Decides: Which Tea Goes With Which Meal》发布（`tea/the-table-decides/`，正文约 1,756 词）。写茶与餐食搭配：广式茶楼默认普洱（引清·赵学敏《本草纲目拾遗》1765「味苦性刻，解油腻牛羊毒」）；机制段讲脂肪不溶于水、茶多酚占干叶 18–36% 与唾液富脯蛋白结合即「涩」（不是味觉），回甘／生津是同一反射，并明说茶不解脂；火锅例外段写重庆老鹰茶（毛豹皮樟，樟科非茶）与潮汕牛肉火锅配单丛；清蒸鱼配龙井／白牡丹、蟹配姜茶并引《茶经·一之源》「茶之为用，味至寒」；文化锚为苏轼《仇池笔记·论茶》「每食已，以浓茶漱口…肉在齿间，消缩脱去」整段 blockquote 原文＋英译，并点出同段首句「然暗中损人不少」；硬数字：2023 年全国茶叶产量 355 万吨（国家统计局统计公报，+6.1%）、茶多酚 18–36%、绿茶 75–85°C、茶汤 60–70°C、5g/110ml；第三人称声音为广州龙津路茶楼推车阿姨「点心咁油，唔饮普洱点得啊？」；正文含 zhouyang 叙事段（13 年 MS/Google/NVIDIA 调试＝一次只改一个变量）；结尾落在「先吃还是先喝」的实操结论（边吃边喝）；Amazon 3 条（熟普 B09TNR5X93、白牡丹 B010RYT8VU、六类茶样 B0FJQZNNZP）；封面／缩略图为广州早茶满桌点心＋玻璃茶壶实拍（3377×2048，搜狐 itc.cn，vision 全分辨率核验：无文字无水印无正脸非 AI），封面 3:2 裁 1200×800，缩略图同源另取景 600×300；已更新 tea/index.html（Guides & Teaware 段）、首页茶区（恰好 6 张）、tea/index.xml、sitemap.xml、search-index.json、tags/guide 与 tags/tea-101 卡片。
 - 2026-12-16：茶文化 #9《No Sugar, No Milk: How China Decided Tea Should Taste Like Tea》发布（`tea/no-sugar-no-milk/`，正文约 1,680 词）。写「中国茶不加糖不加奶」：唐煎茶里撒盐是常态（引《茶经·五之煮》「初沸，则水合量，调之以盐味」），陆羽在《茶经·六之饮》把加葱姜枣橘皮茱萸薄荷煮百沸骂成「斯沟渠间弃水耳，而习俗不已」（整段 blockquote 原文＋英译）；宋点茶、1391 年洪武二十四年罢造龙团改散茶撮泡 → 冲泡只需两样东西（叶与水），回甘（returning sweetness）因此只能等不能加；硬数字：1662 年凯瑟琳王后、1664 年东印度公司 2 磅 2 盎司／40 先令每磅、1784 年 Commutation Act 茶税 119%→12.5%、1700→1800 英格兰人均糖耗 4→18 磅（Mintz）、2012 年江门起家的喜茶（2016 改名，2017 上海来福士首店）、2017 年上海市消保委 51 杯奶茶最高含糖 62 克（约 14 块方糖）；第三人称声音为陕西南路茶铺老板「先喝，喝完还想加糖，再来找我」；开头为藏族厨房一碗酥油茶（盐＋牦牛酥油，不是糖），结尾按计划落在两个反问上（不写怎么做、也无 Next hook）；封面为藏族酥油茶实拍（金属壶倒进铜银高脚碗，桌上是糌粑与奶渣，1242×745，搜狐 itc.cn 2025-07 图，vision 全分辨率核验：无文字无水印无品牌无正脸非 AI），3:2 裁 1200×800；缩略图同源另取景 600×300。Amazon 1 条（六类茶样套装 B0FJQZNNZP）。已在正文加图注（篇首 caption）与全站唯一 blockquote。
